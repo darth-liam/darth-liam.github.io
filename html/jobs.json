@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T22:59:40.155Z",
-  "count": 9236,
+  "updated_at": "2026-11-29T14:36:22.002Z",
+  "count": 9220,
   "sources": {
     "RemoteOK": {
       "ok": true,
@@ -116,7 +116,7 @@
     },
     "Greenhouse:waymo": {
       "ok": true,
-      "count": 354
+      "count": 353
     },
     "Greenhouse:neuralink": {
       "ok": true,
@@ -152,7 +152,7 @@
     },
     "Lever:dexterity": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "Lever:waabi": {
       "ok": true,
@@ -219,8 +219,8 @@
       "error": "Error: https://avav.wd1.myworkdayjobs.com/wday/cxs/avav/AVAV/jobs -> HTTP 429"
     },
     "Workday:Wisk Aero": {
-      "ok": false,
-      "error": "Error: https://wisk.wd108.myworkdayjobs.com/wday/cxs/wisk/Wisk_Careers/jobs -> HTTP 429"
+      "ok": true,
+      "count": 0
     },
     "Workday:Moog Inc": {
       "ok": false,
@@ -365,6 +365,1634 @@
   },
   "jobs": [
     {
+      "id": "greenhouse-waymo-8380173",
+      "title": "Senior Signal Integrity and Power Integrity Engineer",
+      "company": "Waymo",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8380173",
+      "source": "Greenhouse",
+      "tags": [
+        "Signal (83K)"
+      ],
+      "posted": "2026-11-29T08:51:35-05:00"
+    },
+    {
+      "id": "arbeitnow-senior-solutions-architect-transport-london-404445",
+      "title": "Senior Solutions Architect (Transport)",
+      "company": "databricks",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-transport-london-404445",
+      "source": "Arbeitnow",
+      "tags": [
+        "Field Engineering - Other"
+      ],
+      "posted": "2026-11-29T12:55:22.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-156311",
+      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+      "company": "databricks",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-156311",
+      "source": "Arbeitnow",
+      "tags": [
+        "Field Engineering - Other"
+      ],
+      "posted": "2026-11-29T12:55:22.000Z"
+    },
+    {
+      "id": "arbeitnow-tactical-data-link-expert-all-genders-munich-bavaria-238865",
+      "title": "Tactical Data Link Expert (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/tactical-data-link-expert-all-genders-munich-bavaria-238865",
+      "source": "Arbeitnow",
+      "tags": [
+        "Ground Control Station"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-software-engineer-embedded-systems-all-genders-munich-bavaria-171919",
+      "title": "Software Engineer – Embedded Systems (All genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-engineer-embedded-systems-all-genders-munich-bavaria-171919",
+      "source": "Arbeitnow",
+      "tags": [
+        "Ground Control Station"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-hardware-project-manager-all-genders-munich-bavaria-25778",
+      "title": "Senior Hardware Project Manager (All genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-hardware-project-manager-all-genders-munich-bavaria-25778",
+      "source": "Arbeitnow",
+      "tags": [
+        "OWE-V"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-operations-planning-analytics-lead-all-genders-munich-bavaria-353425",
+      "title": "Operations Planning & Analytics Lead (All genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/operations-planning-analytics-lead-all-genders-munich-bavaria-353425",
+      "source": "Arbeitnow",
+      "tags": [
+        "Operations Excellence"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-field-robotics-engineer-data-operations-all-genders-munich-bavaria-137974",
+      "title": "Field Robotics Engineer – Data Operations (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/field-robotics-engineer-data-operations-all-genders-munich-bavaria-137974",
+      "source": "Arbeitnow",
+      "tags": [
+        "Perception Data Operations"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-data-engineer-all-genders-munich-bavaria-51886",
+      "title": "Data Engineer (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/data-engineer-all-genders-munich-bavaria-51886",
+      "source": "Arbeitnow",
+      "tags": [
+        "Flight Science"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-gnc-engineer-navigation-flight-software-parsdorf-bavaria-201714",
+      "title": "(Senior) GNC Engineer - Navigation, Flight Software (m/f/d)",
+      "company": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-gnc-engineer-navigation-flight-software-parsdorf-bavaria-201714",
+      "source": "Arbeitnow",
+      "tags": [
+        "Flight Software"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-event-specialist-parsdorf-bavaria-351250",
+      "title": "Senior Event Specialist (f/m/d)",
+      "company": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-event-specialist-parsdorf-bavaria-351250",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T12:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-business-director-biddable-london-44866",
+      "title": "Business Director, Biddable",
+      "company": "wppmedia",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/business-director-biddable-london-44866",
+      "source": "Arbeitnow",
+      "tags": [
+        "Media Management & Delivery"
+      ],
+      "posted": "2026-11-29T12:55:19.000Z"
+    },
+    {
+      "id": "arbeitnow-associate-director-programmatic-london-328576",
+      "title": "Associate Director, Programmatic",
+      "company": "wppmedia",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-director-programmatic-london-328576",
+      "source": "Arbeitnow",
+      "tags": [
+        "Media Management & Delivery"
+      ],
+      "posted": "2026-11-29T12:55:19.000Z"
+    },
+    {
+      "id": "arbeitnow-commercial-legal-counsel-contractor-405323",
+      "title": "Commercial Legal Counsel (Contractor)",
+      "company": "Liftoff",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/liftoff/commercial-legal-counsel-contractor-405323",
+      "source": "Arbeitnow",
+      "tags": [
+        "Exec & Legal"
+      ],
+      "posted": "2026-11-29T12:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+      "source": "Arbeitnow",
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "posted": "2026-11-29T12:51:32.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-430239",
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
+      "source": "Arbeitnow",
+      "tags": [
+        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "posted": "2026-11-29T12:51:32.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-178409",
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+      "source": "Arbeitnow",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "posted": "2026-11-29T12:51:32.000Z"
+    },
+    {
+      "id": "arbeitnow-solutions-engineer-level-1-london-113929",
+      "title": "Solutions Engineer Level 1 - London",
+      "company": "TransPerfect",
+      "location": "London, Greater London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/transperfect/solutions-engineer-level-1-london-113929",
+      "source": "Arbeitnow",
+      "tags": [
+        "Trial Interactive"
+      ],
+      "posted": "2026-11-29T12:51:31.000Z"
+    },
+    {
+      "id": "arbeitnow-sales-account-executive-paris-234466",
+      "title": "Sales Account Executive",
+      "company": "TransPerfect",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/transperfect/sales-account-executive-paris-234466",
+      "source": "Arbeitnow",
+      "tags": [
+        "Sales"
+      ],
+      "posted": "2026-11-29T12:51:30.000Z"
+    },
+    {
+      "id": "arbeitnow-strategic-account-director-london-313046",
+      "title": "Strategic Account Director",
+      "company": "Plentific",
+      "location": "London Office",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plentific/strategic-account-director-london-313046",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T12:40:13.000Z"
+    },
+    {
+      "id": "arbeitnow-optronics-engineer-thermal-camera-paris-473734",
+      "title": "Optronics Engineer - Thermal Camera",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/optronics-engineer-thermal-camera-paris-473734",
+      "source": "Arbeitnow",
+      "tags": [
+        "R&D"
+      ],
+      "posted": "2026-11-29T12:40:13.000Z"
+    },
+    {
+      "id": "arbeitnow-system-engineer-lausanne-308459",
+      "title": "System Engineer",
+      "company": "Harmattan Ai",
+      "location": "Lausanne",
+      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/system-engineer-lausanne-308459",
+      "source": "Arbeitnow",
+      "tags": [
+        "R&D"
+      ],
+      "posted": "2026-11-29T12:40:13.000Z"
+    },
+    {
+      "id": "arbeitnow-software-engineer-london-60066",
+      "title": "Software Engineer",
+      "company": "Griffin",
+      "location": "London or remote within the UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-london-60066",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T12:40:12.000Z"
+    },
+    {
+      "id": "arbeitnow-founding-gtm-london-835",
+      "title": "Founding GTM",
+      "company": "Seamflow",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/seamflow/founding-gtm-london-835",
+      "source": "Arbeitnow",
+      "tags": [
+        "Sales"
+      ],
+      "posted": "2026-11-29T12:40:12.000Z"
+    },
+    {
+      "id": "arbeitnow-werkstudent-office-team-management-aachen-f-m-365783",
+      "title": "Werkstudent Office & Team Management - Aachen (F/M/*)",
+      "company": "Amber",
+      "location": "Aachen",
+      "url": "https://www.arbeitnow.com/jobs/companies/amber/werkstudent-office-team-management-aachen-f-m-365783",
+      "source": "Arbeitnow",
+      "tags": [
+        "Administration"
+      ],
+      "posted": "2026-11-29T12:40:11.000Z"
+    },
+    {
+      "id": "arbeitnow-office-team-management-aachen-f-m-314540",
+      "title": "Office & Team Management - Aachen (F/M/*)",
+      "company": "Amber",
+      "location": "Aachen",
+      "url": "https://www.arbeitnow.com/jobs/companies/amber/office-team-management-aachen-f-m-314540",
+      "source": "Arbeitnow",
+      "tags": [
+        "Administration"
+      ],
+      "posted": "2026-11-29T12:40:11.000Z"
+    },
+    {
+      "id": "arbeitnow-technical-product-owner-berlin-282292",
+      "title": "Technical Product Owner",
+      "company": "NetBird",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/netbird/technical-product-owner-berlin-282292",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T12:40:11.000Z"
+    },
+    {
+      "id": "arbeitnow-solutions-engineer-upmarket-pre-sales-emea-london-216137",
+      "title": "Solutions Engineer (Upmarket, Pre-Sales) - EMEA",
+      "company": "Vanta",
+      "location": "London, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/vanta/solutions-engineer-upmarket-pre-sales-emea-london-216137",
+      "source": "Arbeitnow",
+      "tags": [
+        "Revenue"
+      ],
+      "posted": "2026-11-29T12:40:11.000Z"
+    },
+    {
+      "id": "arbeitnow-chief-of-staff-berlin-416333",
+      "title": "Chief of Staff (f/d/m)",
+      "company": "Ceezer",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/ceezer/chief-of-staff-berlin-416333",
+      "source": "Arbeitnow",
+      "tags": [
+        "Central Functions"
+      ],
+      "posted": "2026-11-29T12:40:10.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-product-designer-munich-349358",
+      "title": "Senior Product Designer (w/m/d)",
+      "company": "Skalar",
+      "location": "München",
+      "url": "https://www.arbeitnow.com/jobs/companies/skalar/senior-product-designer-munich-349358",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T12:40:10.000Z"
+    },
+    {
+      "id": "arbeitnow-solutions-architect-london-253810",
+      "title": "Solutions Architect",
+      "company": "Talos Trading",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/solutions-architect-london-253810",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T12:40:10.000Z"
+    },
+    {
+      "id": "arbeitnow-product-designer-london-5182",
+      "title": "Product Designer",
+      "company": "Airspeed",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airspeed/product-designer-london-5182",
+      "source": "Arbeitnow",
+      "tags": [
+        "Product"
+      ],
+      "posted": "2026-11-29T12:40:10.000Z"
+    },
+    {
+      "id": "arbeitnow-content-creatorin-werkstudentin-praktikum-hochzeit-social-media-hybrid-remote-hamburg-44810",
+      "title": "Content Creator:in (Werkstudent:in / Praktikum) – Hochzeit & Social Media, Hybrid/Remote",
+      "company": "Weddybird",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/weddybird/content-creatorin-werkstudentin-praktikum-hochzeit-social-media-hybrid-remote-hamburg-44810",
+      "source": "Arbeitnow",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "posted": "2026-11-29T12:00:46.000Z"
+    },
+    {
+      "id": "arbeitnow-business-analyst-dresden-444853",
+      "title": "Business Analyst (m/w/d)",
+      "company": "pluszwei GmbH",
+      "location": "Dresden",
+      "url": "https://www.arbeitnow.com/jobs/companies/pluszwei-gmbh/business-analyst-dresden-444853",
+      "source": "Arbeitnow",
+      "tags": [
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "posted": "2026-11-29T12:00:46.000Z"
+    },
+    {
+      "id": "arbeitnow-content-marketing-specialist-40-brugg-483150",
+      "title": "Content & Marketing Specialist (40%)",
+      "company": "mygrid AG",
+      "location": "Brugg",
+      "url": "https://www.arbeitnow.ch/jobs/companies/mygrid-ag/content-marketing-specialist-40-brugg-483150",
+      "source": "Arbeitnow",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "posted": "2026-11-29T11:31:22.000Z"
+    },
+    {
+      "id": "arbeitnow-associate-strategy-director-experience-70730",
+      "title": "Associate Strategy Director, Experience",
+      "company": "dept",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/associate-strategy-director-experience-70730",
+      "source": "Arbeitnow",
+      "tags": [
+        "Strategy"
+      ],
+      "posted": "2026-11-29T09:55:25.000Z"
+    },
+    {
+      "id": "arbeitnow-solutions-architect-london-73381",
+      "title": "Solutions Architect",
+      "company": "veeamsoftware",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/solutions-architect-london-73381",
+      "source": "Arbeitnow",
+      "tags": [
+        "Regional Technical Sales EMEA 1000031"
+      ],
+      "posted": "2026-11-29T09:55:24.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-counsel-emea-employment-434831",
+      "title": "Senior Counsel, EMEA Employment",
+      "company": "veeamsoftware",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831",
+      "source": "Arbeitnow",
+      "tags": [
+        "Legal",
+        "Employment and Immigration 1009610"
+      ],
+      "posted": "2026-11-29T09:55:24.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-network-engineer-deployment-442074",
+      "title": "Senior Network Engineer – Deployment",
+      "company": "Nscaleoperationsukltd",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nscaleoperationsukltd/senior-network-engineer-deployment-442074",
+      "source": "Arbeitnow",
+      "tags": [
+        "AI Infra Deployment"
+      ],
+      "posted": "2026-11-29T09:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-director-low-voltage-fiber-deployment-emea-223953",
+      "title": "Senior Director, Low Voltage/Fiber Deployment EMEA",
+      "company": "Nscaleoperationsukltd",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nscaleoperationsukltd/senior-director-low-voltage-fiber-deployment-emea-223953",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Center Infrastructure"
+      ],
+      "posted": "2026-11-29T09:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-principal-competitive-strategist-staines-116841",
+      "title": "Principal Competitive Strategist",
+      "company": "purestorage",
+      "location": "Staines",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/principal-competitive-strategist-staines-116841",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T09:55:22.000Z"
+    },
+    {
+      "id": "arbeitnow-presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
+      "title": "Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
+      "company": "purestorage",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
+      "source": "Arbeitnow",
+      "tags": [
+        "Sales"
+      ],
+      "posted": "2026-11-29T09:55:22.000Z"
+    },
+    {
+      "id": "arbeitnow-principal-competitive-strategist-munich-72232",
+      "title": "Principal Competitive Strategist",
+      "company": "purestorage",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/principal-competitive-strategist-munich-72232",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T09:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-regional-sales-director-data-security-emea-apj-340868",
+      "title": "Regional Sales Director, Data Security - EMEA & APJ",
+      "company": "zscaler",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zscaler/regional-sales-director-data-security-emea-apj-340868",
+      "source": "Arbeitnow",
+      "tags": [
+        "Global Specialty Sales"
+      ],
+      "posted": "2026-11-29T09:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-growth-generalist-london-188915",
+      "title": "Growth generalist",
+      "company": "Slingshotai",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/slingshotai/growth-generalist-london-188915",
+      "source": "Arbeitnow",
+      "tags": [
+        "Marketing"
+      ],
+      "posted": "2026-11-29T09:40:23.000Z"
+    },
+    {
+      "id": "arbeitnow-product-engineer-backend-old-street-30386",
+      "title": "Product Engineer (Backend)",
+      "company": "Granola",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/granola/product-engineer-backend-old-street-30386",
+      "source": "Arbeitnow",
+      "tags": [
+        "Tech"
+      ],
+      "posted": "2026-11-29T09:40:22.000Z"
+    },
+    {
+      "id": "arbeitnow-product-engineer-full-stack-old-street-23487",
+      "title": "Product Engineer (Full Stack)",
+      "company": "Granola",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/granola/product-engineer-full-stack-old-street-23487",
+      "source": "Arbeitnow",
+      "tags": [
+        "Tech"
+      ],
+      "posted": "2026-11-29T09:40:22.000Z"
+    },
+    {
+      "id": "arbeitnow-marketing-and-events-associate-london-186609",
+      "title": "Marketing and Events Associate",
+      "company": "Stacks",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stacks/marketing-and-events-associate-london-186609",
+      "source": "Arbeitnow",
+      "tags": [
+        "Marketing"
+      ],
+      "posted": "2026-11-29T09:40:22.000Z"
+    },
+    {
+      "id": "arbeitnow-content-lead-london-33885",
+      "title": "Content Lead",
+      "company": "Stacks",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stacks/content-lead-london-33885",
+      "source": "Arbeitnow",
+      "tags": [
+        "Marketing"
+      ],
+      "posted": "2026-11-29T09:40:22.000Z"
+    },
+    {
+      "id": "arbeitnow-employee-relations-advisor-london-461472",
+      "title": "Employee Relations Advisor",
+      "company": "Zego",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zego/employee-relations-advisor-london-461472",
+      "source": "Arbeitnow",
+      "tags": [
+        "People"
+      ],
+      "posted": "2026-11-29T09:40:22.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-solution-engineer-pre-sales-london-11769",
+      "title": "Senior Solution Engineer (Pre-Sales)",
+      "company": "Zip",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zip/senior-solution-engineer-pre-sales-london-11769",
+      "source": "Arbeitnow",
+      "tags": [
+        "Pre-Sales"
+      ],
+      "posted": "2026-11-29T09:40:22.000Z"
+    },
+    {
+      "id": "arbeitnow-tech-lead-autonomy-performance-robotaxi-london-23359",
+      "title": "Tech Lead - Autonomy Performance, Robotaxi",
+      "company": "Wayve",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/tech-lead-autonomy-performance-robotaxi-london-23359",
+      "source": "Arbeitnow",
+      "tags": [
+        "Vehicle SW Engineering"
+      ],
+      "posted": "2026-11-29T09:40:21.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-data-scientist-476639",
+      "title": "Senior Data Scientist",
+      "company": "Duck Duck Go",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data Science"
+      ],
+      "posted": "2026-11-29T09:40:20.000Z"
+    },
+    {
+      "id": "arbeitnow-field-sales-team-lead-lyon-french-and-english-speaking-229117",
+      "title": "Field Sales Team Lead, Lyon (French and English Speaking)",
+      "company": "Lightspeedhq",
+      "location": "Lyon",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lightspeedhq/field-sales-team-lead-lyon-french-and-english-speaking-229117",
+      "source": "Arbeitnow",
+      "tags": [
+        "Sales"
+      ],
+      "posted": "2026-11-29T09:40:20.000Z"
+    },
+    {
+      "id": "arbeitnow-security-engineer-paris-21496",
+      "title": "Security Engineer",
+      "company": "Resilience Care",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/resilience-care/security-engineer-paris-21496",
+      "source": "Arbeitnow",
+      "tags": [
+        "Tech"
+      ],
+      "posted": "2026-11-29T09:40:20.000Z"
+    },
+    {
+      "id": "arbeitnow-forward-deployed-engineer-berlin-72502",
+      "title": "Forward Deployed Engineer (m/f/d)",
+      "company": "Artificial",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/artificial/forward-deployed-engineer-berlin-72502",
+      "source": "Arbeitnow",
+      "tags": [
+        "Delivery"
+      ],
+      "posted": "2026-11-29T09:40:19.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-backend-engineer-core-devops-434401",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
+      "source": "Arbeitnow",
+      "tags": [
+        "DevOps Engineering"
+      ],
+      "posted": "2026-11-29T06:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-demo-architect-emea-321592",
+      "title": "Demo Architect, EMEA",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-demo-architect-emea-321592",
+      "source": "Arbeitnow",
+      "tags": [
+        "SA"
+      ],
+      "posted": "2026-11-29T06:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-data-scientist-enterprise-analytics-492606",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "gitlab",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
+      "source": "Arbeitnow",
+      "tags": [
+        "Data"
+      ],
+      "posted": "2026-11-29T06:55:23.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-av-engineer-london-292793",
+      "title": "Senior AV Engineer",
+      "company": "intercom",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/senior-av-engineer-london-292793",
+      "source": "Arbeitnow",
+      "tags": [
+        "R&D"
+      ],
+      "posted": "2026-11-29T06:55:21.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-deployment-engineer-munich-437788",
+      "title": "Senior Deployment Engineer",
+      "company": "celonis",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-deployment-engineer-munich-437788",
+      "source": "Arbeitnow",
+      "tags": [
+        "Services"
+      ],
+      "posted": "2026-11-29T06:55:20.000Z"
+    },
+    {
+      "id": "arbeitnow-lead-deployment-architect-ai-munich-390164",
+      "title": "Lead Deployment Architect - AI",
+      "company": "celonis",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/lead-deployment-architect-ai-munich-390164",
+      "source": "Arbeitnow",
+      "tags": [
+        "Services"
+      ],
+      "posted": "2026-11-29T06:55:20.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-account-executive-life-sciences-pharma-paris-130661",
+      "title": "Senior Account Executive Life Sciences & Pharma",
+      "company": "celonis",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-account-executive-life-sciences-pharma-paris-130661",
+      "source": "Arbeitnow",
+      "tags": [
+        "Sales"
+      ],
+      "posted": "2026-11-29T06:55:20.000Z"
+    },
+    {
+      "id": "arbeitnow-director-for-proposition-growth-hatfield-156234",
+      "title": "Director for Proposition & Growth",
+      "company": "ocadogroup",
+      "location": "Hatfield",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/director-for-proposition-growth-hatfield-156234",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial Senior Leadership (Department)"
+      ],
+      "posted": "2026-11-29T06:55:19.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-backend-engineergo-storage-platform-london-405761",
+      "title": "Senior Backend Engineer(Go), Storage Platform",
+      "company": "wolt",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wolt/senior-backend-engineergo-storage-platform-london-405761",
+      "source": "Arbeitnow",
+      "tags": [
+        "Core Engineering"
+      ],
+      "posted": "2026-11-29T06:55:19.000Z"
+    },
+    {
+      "id": "arbeitnow-security-engineer-amsterdam-433686",
+      "title": "Security Engineer",
+      "company": "Teampicnic",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/security-engineer-amsterdam-433686",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T06:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-analytics-future-leaders-graduate-program-dusseldorf-north-rhine-westphalia-24341",
+      "title": "Analytics - Future Leaders Graduate Program",
+      "company": "Teampicnic",
+      "location": "Düsseldorf, North Rhine-Westphalia",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/analytics-future-leaders-graduate-program-dusseldorf-north-rhine-westphalia-24341",
+      "source": "Arbeitnow",
+      "tags": [
+        "Graduate Programs"
+      ],
+      "posted": "2026-11-29T06:55:17.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-ai-agents-amsterdam-309311",
+      "title": "Senior Software Engineer, AI Agents",
+      "company": "Datasnipper",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-software-engineer-ai-agents-amsterdam-309311",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T06:40:30.000Z"
+    },
+    {
+      "id": "arbeitnow-sales-development-representative-smb-primary-care-france-paris-282961",
+      "title": "Sales Development Representative,  SMB & Primary Care - France",
+      "company": "Nabla",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nabla/sales-development-representative-smb-primary-care-france-paris-282961",
+      "source": "Arbeitnow",
+      "tags": [
+        "GTM - France"
+      ],
+      "posted": "2026-11-29T06:40:29.000Z"
+    },
+    {
+      "id": "arbeitnow-customer-success-specialist-france-paris-205617",
+      "title": "Customer Success Specialist - France",
+      "company": "Nabla",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nabla/customer-success-specialist-france-paris-205617",
+      "source": "Arbeitnow",
+      "tags": [
+        "GTM - France"
+      ],
+      "posted": "2026-11-29T06:40:29.000Z"
+    },
+    {
+      "id": "arbeitnow-marketing-france-internship-paris-15087",
+      "title": "Marketing France - Internship",
+      "company": "Nabla",
+      "location": "Paris office",
+      "url": "https://www.arbeitnow.fr/jobs/companies/nabla/marketing-france-internship-paris-15087",
+      "source": "Arbeitnow",
+      "tags": [
+        "GTM - France"
+      ],
+      "posted": "2026-11-29T06:40:29.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-hw-engineer-signal-and-power-integrity-headington-oxford-336606",
+      "title": "Senior HW Engineer – Signal and Power Integrity",
+      "company": "Lumai",
+      "location": "Oxford HQ",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-signal-and-power-integrity-headington-oxford-336606",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technical Team"
+      ],
+      "posted": "2026-11-29T06:40:27.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-hw-engineer-pcb-analog-design-headington-oxford-239890",
+      "title": "Senior HW Engineer – PCB Analog Design",
+      "company": "Lumai",
+      "location": "Oxford HQ",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-pcb-analog-design-headington-oxford-239890",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technical Team"
+      ],
+      "posted": "2026-11-29T06:40:27.000Z"
+    },
+    {
+      "id": "arbeitnow-full-stack-engineer-london-84277",
+      "title": "Full Stack Engineer",
+      "company": "Lindus",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lindus/full-stack-engineer-london-84277",
+      "source": "Arbeitnow",
+      "tags": [
+        "Product and Engineering"
+      ],
+      "posted": "2026-11-29T06:40:27.000Z"
+    },
+    {
+      "id": "arbeitnow-lead-talent-acquisition-emea-paris-444917",
+      "title": "Lead Talent Acquisition EMEA",
+      "company": "Pelico",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pelico/lead-talent-acquisition-emea-paris-444917",
+      "source": "Arbeitnow",
+      "tags": [
+        "Internal Operations"
+      ],
+      "posted": "2026-11-29T06:40:27.000Z"
+    },
+    {
+      "id": "arbeitnow-member-of-scientific-staff-product-london-413335",
+      "title": "Member of Scientific Staff, Product",
+      "company": "Ai Bio",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ai-bio/member-of-scientific-staff-product-london-413335",
+      "source": "Arbeitnow",
+      "tags": [
+        "Science"
+      ],
+      "posted": "2026-11-29T06:40:26.000Z"
+    },
+    {
+      "id": "arbeitnow-creative-strategist-producer-meta-ads-london-49522",
+      "title": "Creative Strategist & Producer (Meta Ads)",
+      "company": "Nous",
+      "location": "Nous HQ",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/creative-strategist-producer-meta-ads-london-49522",
+      "source": "Arbeitnow",
+      "tags": [
+        "Growth"
+      ],
+      "posted": "2026-11-29T06:40:26.000Z"
+    },
+    {
+      "id": "arbeitnow-account-executive-london-243120",
+      "title": "Account Executive",
+      "company": "Kota",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kota/account-executive-london-243120",
+      "source": "Arbeitnow",
+      "tags": [
+        "Go To Market"
+      ],
+      "posted": "2026-11-29T06:40:25.000Z"
+    },
+    {
+      "id": "arbeitnow-international-expansion-netherlands-246214",
+      "title": "International Expansion - Netherlands",
+      "company": "Axle Careers",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/axle-careers/international-expansion-netherlands-246214",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T06:40:25.000Z"
+    },
+    {
+      "id": "arbeitnow-international-expansion-germany-127083",
+      "title": "International Expansion - Germany",
+      "company": "Axle Careers",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/axle-careers/international-expansion-germany-127083",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T06:40:24.000Z"
+    },
+    {
+      "id": "arbeitnow-international-expansion-london-407534",
+      "title": "International Expansion",
+      "company": "Axle Careers",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/international-expansion-london-407534",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T06:40:24.000Z"
+    },
+    {
+      "id": "arbeitnow-commercial-london-174317",
+      "title": "Commercial",
+      "company": "Axle Careers",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/commercial-london-174317",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T06:40:24.000Z"
+    },
+    {
+      "id": "arbeitnow-forward-deployed-engineer-london-24133",
+      "title": "Forward Deployed Engineer",
+      "company": "Frontier Health",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/forward-deployed-engineer-london-24133",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T06:40:24.000Z"
+    },
+    {
+      "id": "arbeitnow-commercial-france-paris-231807",
+      "title": "Commercial - France",
+      "company": "Axle Careers",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/axle-careers/commercial-france-paris-231807",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T06:40:24.000Z"
+    },
+    {
+      "id": "arbeitnow-international-expansion-france-paris-135521",
+      "title": "International Expansion - France",
+      "company": "Axle Careers",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/axle-careers/international-expansion-france-paris-135521",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T06:40:24.000Z"
+    },
+    {
+      "id": "arbeitnow-voice-talent-required-french-female-remote-paris-191483",
+      "title": "Voice Talent Required - French (female) - Remote",
+      "company": "LILT (Production)",
+      "location": "France (Remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lilt-production/voice-talent-required-french-female-remote-paris-191483",
+      "source": "Arbeitnow",
+      "tags": [
+        "LiltLancer Community"
+      ],
+      "posted": "2026-11-29T06:40:24.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-metrology-engineer-aachen-409603",
+      "title": "Senior Metrology Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "location": "Aachen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-metrology-engineer-aachen-409603",
+      "source": "Arbeitnow",
+      "tags": [
+        "Fab Management"
+      ],
+      "posted": "2026-11-29T06:40:23.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-ate-test-engineer-aachen-260796",
+      "title": "Senior ATE Test Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "location": "Aachen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-ate-test-engineer-aachen-260796",
+      "source": "Arbeitnow",
+      "tags": [
+        "Design Enablement"
+      ],
+      "posted": "2026-11-29T06:40:23.000Z"
+    },
+    {
+      "id": "arbeitnow-photonic-design-engineer-aachen-478578",
+      "title": "Photonic Design Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "location": "Aachen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/photonic-design-engineer-aachen-478578",
+      "source": "Arbeitnow",
+      "tags": [
+        "Design Enablement"
+      ],
+      "posted": "2026-11-29T06:40:23.000Z"
+    },
+    {
+      "id": "arbeitnow-software-engineer-ii-backend-london-174625",
+      "title": "Software Engineer-II  Backend",
+      "company": "Socure",
+      "location": "Hybrid - London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/socure/software-engineer-ii-backend-london-174625",
+      "source": "Arbeitnow",
+      "tags": [
+        "Tech"
+      ],
+      "posted": "2026-11-29T06:40:23.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-engineer-high-performance-data-systems-london-181653",
+      "title": "Senior Engineer, High Performance Data Systems",
+      "company": "Encord",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/encord/senior-engineer-high-performance-data-systems-london-181653",
+      "source": "Arbeitnow",
+      "tags": [
+        "EPD"
+      ],
+      "posted": "2026-11-29T06:40:23.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-ai-engineer-kunden-service-bern-487704",
+      "title": "Senior AI Engineer Kunden-Service",
+      "company": "QuBit Consulting & Solutions AG",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
+      "source": "Arbeitnow",
+      "tags": [
+        "AI-Engineering & Adoption",
+        "Remote"
+      ],
+      "posted": "2026-11-29T06:31:21.000Z"
+    },
+    {
+      "id": "arbeitnow-principal-electrical-engineer-osnabruck-465467",
+      "title": "Principal Electrical Engineer",
+      "company": "Envipco",
+      "location": "Osnabrück, Niedersachsen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/envipco/principal-electrical-engineer-osnabruck-465467",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T06:31:18.000Z"
+    },
+    {
+      "id": "arbeitnow-manager-director-bereich-tierhaltung-geflugel-kothen-ot-baasdorf-74231",
+      "title": "Manager / Director Bereich Tierhaltung Geflügel (m/w/d)",
+      "company": "Wimex-Gruppe",
+      "location": "Köthen OT Baasdorf, Sachsen-Anhalt, Deutschland",
+      "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/manager-director-bereich-tierhaltung-geflugel-kothen-ot-baasdorf-74231",
+      "source": "Arbeitnow",
+      "tags": [
+        "Wimex Agrarprodukte Import und Export GmbH"
+      ],
+      "posted": "2026-11-29T06:31:18.000Z"
+    },
+    {
+      "id": "arbeitnow-remote-senior-product-engineer-ims-all-genders-berlin-209908",
+      "title": "Senior Product Engineer, IMS (all genders)",
+      "company": "Distribusion Technologies",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
+      "source": "Arbeitnow",
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "posted": "2026-11-29T06:31:14.000Z"
+    },
+    {
+      "id": "arbeitnow-principal-engineer-product-security-berlin-62603",
+      "title": "Principal Engineer, Product Security (m/f/x)",
+      "company": "commercetools",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/commercetools/principal-engineer-product-security-berlin-62603",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T03:55:32.000Z"
+    },
+    {
+      "id": "arbeitnow-principal-engineer-product-security-munchen-bayern-134806",
+      "title": "Principal Engineer, Product Security (m/f/x)",
+      "company": "commercetools",
+      "location": "München, Bayern",
+      "url": "https://www.arbeitnow.com/jobs/companies/commercetools/principal-engineer-product-security-munchen-bayern-134806",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T03:55:32.000Z"
+    },
+    {
+      "id": "arbeitnow-strategy-director-creative-strategy-financial-services-london-302482",
+      "title": "Strategy Director - Creative Strategy, Financial Services",
+      "company": "oliver",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oliver/strategy-director-creative-strategy-financial-services-london-302482",
+      "source": "Arbeitnow",
+      "tags": [
+        "Strategy and Planning and Data"
+      ],
+      "posted": "2026-11-29T03:55:19.000Z"
+    },
+    {
+      "id": "arbeitnow-enterprise-account-executive-london-308515",
+      "title": "Enterprise Account Executive",
+      "company": "Plaid",
+      "location": "London Office",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plaid/enterprise-account-executive-london-308515",
+      "source": "Arbeitnow",
+      "tags": [
+        "All Departments"
+      ],
+      "posted": "2026-11-29T03:43:24.000Z"
+    },
+    {
+      "id": "arbeitnow-account-executive-mid-market-london-344236",
+      "title": "Account Executive - Mid-Market",
+      "company": "Plaid",
+      "location": "London Office",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plaid/account-executive-mid-market-london-344236",
+      "source": "Arbeitnow",
+      "tags": [
+        "All Departments"
+      ],
+      "posted": "2026-11-29T03:43:24.000Z"
+    },
+    {
+      "id": "arbeitnow-founders-associate-italy-london-446639",
+      "title": "Founder's Associate – Italy",
+      "company": "Spruce",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-italy-london-446639",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T03:43:24.000Z"
+    },
+    {
+      "id": "arbeitnow-expansion-lead-italy-london-237517",
+      "title": "Expansion Lead – Italy",
+      "company": "Spruce",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/expansion-lead-italy-london-237517",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T03:43:24.000Z"
+    },
+    {
+      "id": "arbeitnow-founders-associate-netherlands-london-48524",
+      "title": "Founder's Associate – Netherlands",
+      "company": "Spruce",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-netherlands-london-48524",
+      "source": "Arbeitnow",
+      "tags": [
+        "Commercial"
+      ],
+      "posted": "2026-11-29T03:43:24.000Z"
+    },
+    {
+      "id": "arbeitnow-insurance-risk-strategy-anywhere-in-france-438649",
+      "title": "Insurance Risk & Strategy",
+      "company": "Alan",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/insurance-risk-strategy-anywhere-in-france-438649",
+      "source": "Arbeitnow",
+      "tags": [
+        "Insurance"
+      ],
+      "posted": "2026-11-29T03:43:23.000Z"
+    },
+    {
+      "id": "arbeitnow-head-of-consulting-cologne-453936",
+      "title": "Head of Consulting",
+      "company": "SoSafe",
+      "location": "Cologne",
+      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/head-of-consulting-cologne-453936",
+      "source": "Arbeitnow",
+      "tags": [
+        "Customer Success"
+      ],
+      "posted": "2026-11-29T03:43:22.000Z"
+    },
+    {
+      "id": "arbeitnow-projektleiter-teamleiter-donnersdorf-206708",
+      "title": "Projektleiter / Teamleiter (m/w/d)",
+      "company": "Tabel GmbH",
+      "location": "Donnersdorf, Bayern, Deutschland",
+      "url": "https://www.arbeitnow.com/jobs/companies/tabel-gmbh/projektleiter-teamleiter-donnersdorf-206708",
+      "source": "Arbeitnow",
+      "tags": [
+        "Tabel"
+      ],
+      "posted": "2026-11-29T03:31:10.000Z"
+    },
+    {
+      "id": "arbeitnow-projektleiter-teamleiter-donnersdorf-403887",
+      "title": "Projektleiter / Teamleiter (m/w/d)",
+      "company": "Tabel GmbH",
+      "location": "Donnersdorf, Bayern, Deutschland",
+      "url": "https://www.arbeitnow.com/jobs/companies/tabel-gmbh/projektleiter-teamleiter-donnersdorf-403887",
+      "source": "Arbeitnow",
+      "tags": [
+        "Tabel"
+      ],
+      "posted": "2026-11-29T03:31:10.000Z"
+    },
+    {
+      "id": "arbeitnow-client-success-senior-manager-452578",
+      "title": "Client Success Senior Manager (m/f/d)",
+      "company": "gympass",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.com/jobs/companies/gympass/client-success-senior-manager-452578",
+      "source": "Arbeitnow",
+      "tags": [
+        "Client Success"
+      ],
+      "posted": "2026-11-29T00:55:18.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-409968",
+      "title": "Senior Software Engineer (m/f/d)",
+      "company": "autoscout24",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968",
+      "source": "Arbeitnow",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-29T00:55:17.000Z"
+    },
+    {
+      "id": "arbeitnow-lead-product-manager-ai-110183",
+      "title": "Lead Product Manager, AI (m/f/d)",
+      "company": "autoscout24",
+      "location": "Unspecified",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183",
+      "source": "Arbeitnow",
+      "tags": [
+        "Product & Design"
+      ],
+      "posted": "2026-11-29T00:55:17.000Z"
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-understanding-paris-423133",
+      "title": "Senior Software Engineer, Understanding",
+      "company": "Algolia",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133",
+      "source": "Arbeitnow",
+      "tags": [
+        "R&D"
+      ],
+      "posted": "2026-11-29T00:55:14.000Z"
+    },
+    {
+      "id": "arbeitnow-intern-credit-operations-automation-berlin-462991",
+      "title": "Intern Credit Operations & Automation (f/m/x)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+      "source": "Arbeitnow",
+      "tags": [
+        "Headquarter Growth"
+      ],
+      "posted": "2026-11-29T00:40:12.000Z"
+    },
+    {
+      "id": "arbeitnow-founders-associate-new-venture-berlin-450314",
+      "title": "Founders Associate (w/m/d) - New Venture",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/founders-associate-new-venture-berlin-450314",
+      "source": "Arbeitnow",
+      "tags": [
+        "Headquarter Growth"
+      ],
+      "posted": "2026-11-29T00:40:12.000Z"
+    },
+    {
+      "id": "arbeitnow-werkstudentin-booking-managerin-berlin-89290",
+      "title": "Werkstudent:in Booking Manager:in (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/werkstudentin-booking-managerin-berlin-89290",
+      "source": "Arbeitnow",
+      "tags": [
+        "Installation PV"
+      ],
+      "posted": "2026-11-29T00:40:11.000Z"
+    },
+    {
+      "id": "amazon-10616098",
+      "title": "Engineering Operation Technician - Night Shift",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616098/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616095",
+      "title": "Engineering Operation Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616095/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616099",
+      "title": "Engineering Operation Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616099/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616096",
+      "title": "Engineering Operation Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616096/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616097",
+      "title": "Engineering Operation Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616097/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616094",
+      "title": "Engineering Operation Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616094/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616091",
+      "title": "Engineering Operation Technician - Night Shift",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616091/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616093",
+      "title": "Engineering Operation Technician - Night Shift",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616093/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616092",
+      "title": "Engineering Operation Technician - Night Shift",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616092/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616100",
+      "title": "Engineering Operation Technician - Night Shift",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616100/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10616165",
+      "title": "Technical Infrastructure Program Manager, Fiber Deployment, Global Connectivity Infrastructure Development",
+      "company": "Amazon",
+      "location": "Frankfurt, Hesse, DEU",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616165/apply",
+      "source": "Amazon",
+      "tags": [
+        "Project/Program/Product Management--Technical"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615737",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615737/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615733",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615733/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615729",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615729/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615730",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615730/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615728",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615728/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615727",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615727/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615744",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615744/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615746",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615746/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615748",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615748/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
+      "id": "amazon-10615750",
+      "title": "ID-Install Technician",
+      "company": "Amazon",
+      "location": "New Florence, Missouri, USA",
+      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615750/apply",
+      "source": "Amazon",
+      "tags": [
+        "Operations, IT, & Support Engineering"
+      ],
+      "posted": "November 29, 2026"
+    },
+    {
       "id": "ashby-harvey-95d7c087-8283-4e17-937d-2ee363ec95ef",
       "title": "Associate Commercial Counsel ",
       "company": "Harvey",
@@ -375,6 +2003,18 @@
         "Legal"
       ],
       "posted": "2026-11-28T22:11:00.804+00:00"
+    },
+    {
+      "id": "arbeitnow-qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
+      "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
+      "company": "EuBiA",
+      "location": "Düsseldorf",
+      "url": "https://www.arbeitnow.com/jobs/companies/eubia/qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
+      "source": "Arbeitnow",
+      "tags": [
+        "Quality Management"
+      ],
+      "posted": "2026-11-28T22:00:36.000Z"
     },
     {
       "id": "arbeitnow-senior-solutions-architect-46499",
@@ -388,54 +2028,6 @@
         "Growth EMEA"
       ],
       "posted": "2026-11-28T21:55:19.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-ua-manager-unannounced-project-london-57025",
-      "title": "Senior UA Manager - Unannounced Project",
-      "company": "Nmcareers",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nmcareers/senior-ua-manager-unannounced-project-london-57025",
-      "source": "Arbeitnow",
-      "tags": [
-        "Zynga Mobile Studios"
-      ],
-      "posted": "2026-11-28T21:55:19.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-senior-medical-writer-principal-medical-writer-44616",
-      "title": "Senior Medical Writer/Principal Medical Writer",
-      "company": "Precisionmedicinegroup",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-medical-writer-principal-medical-writer-44616",
-      "source": "Arbeitnow",
-      "tags": [
-        "Clinical Solutions"
-      ],
-      "posted": "2026-11-28T21:55:18.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-senior-clinical-research-associate-365398",
-      "title": "Senior Clinical Research Associate",
-      "company": "Precisionmedicinegroup",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-365398",
-      "source": "Arbeitnow",
-      "tags": [
-        "Clinical Solutions"
-      ],
-      "posted": "2026-11-28T21:55:18.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-principal-senior-clinical-data-scientist-400100",
-      "title": "Principal/Senior Clinical Data Scientist",
-      "company": "Precisionmedicinegroup",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-principal-senior-clinical-data-scientist-400100",
-      "source": "Arbeitnow",
-      "tags": [
-        "Clinical Solutions"
-      ],
-      "posted": "2026-11-28T21:55:18.000Z"
     },
     {
       "id": "arbeitnow-remote-clinical-research-associate-ii-senior-clinical-research-associate-369028",
@@ -498,114 +2090,6 @@
       "posted": "2026-11-28T21:40:14.000Z"
     },
     {
-      "id": "arbeitnow-executive-assistant-manchester-3581",
-      "title": "Executive Assistant",
-      "company": "Ryftpay",
-      "location": "Manchester",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ryftpay/executive-assistant-manchester-3581",
-      "source": "Arbeitnow",
-      "tags": [
-        "People"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-director-of-engineering-cambridge-100007",
-      "title": "Director of Engineering",
-      "company": "Red Gate",
-      "location": "Cambridge",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/red-gate/director-of-engineering-cambridge-100007",
-      "source": "Arbeitnow",
-      "tags": [
-        "Chief Technology Officer"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-lead-product-marketing-manager-london-474920",
-      "title": "Lead Product Marketing Manager",
-      "company": "Faculty",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/lead-product-marketing-manager-london-474920",
-      "source": "Arbeitnow",
-      "tags": [
-        "Marketing"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-product-designer-london-186209",
-      "title": "Senior Product Designer",
-      "company": "Faculty",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-product-designer-london-186209",
-      "source": "Arbeitnow",
-      "tags": [
-        "Product Management & Design"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-product-designer-london-168928",
-      "title": "Senior Product Designer",
-      "company": "Faculty",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-product-designer-london-168928",
-      "source": "Arbeitnow",
-      "tags": [
-        "Product Management & Design"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-data-scientist-london-15504",
-      "title": "Senior Data Scientist",
-      "company": "Faculty",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-data-scientist-london-15504",
-      "source": "Arbeitnow",
-      "tags": [
-        "Data Science"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-data-scientist-london-151388",
-      "title": "Data Scientist",
-      "company": "Faculty",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/data-scientist-london-151388",
-      "source": "Arbeitnow",
-      "tags": [
-        "Data Science"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-software-engineer-london-310585",
-      "title": "Senior Software Engineer",
-      "company": "Kraken",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/senior-software-engineer-london-310585",
-      "source": "Arbeitnow",
-      "tags": [
-        "Tech Development"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-founding-ai-gtm-lead-london-322379",
-      "title": "Founding AI GTM Lead",
-      "company": "Neudata",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/neudata/founding-ai-gtm-lead-london-322379",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales"
-      ],
-      "posted": "2026-11-28T21:40:14.000Z"
-    },
-    {
       "id": "arbeitnow-digital-content-creator-berlin-93617",
       "title": "Digital Content Creator (f/m/d)",
       "company": "Focused",
@@ -640,42 +2124,6 @@
         "Business Operations"
       ],
       "posted": "2026-11-28T21:40:12.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-crm-manager-conversion-lifecycle-london-370777",
-      "title": "Senior CRM Manager - Conversion & Lifecycle",
-      "company": "M Kopa",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/m-kopa/senior-crm-manager-conversion-lifecycle-london-370777",
-      "source": "Arbeitnow",
-      "tags": [
-        "Fintech"
-      ],
-      "posted": "2026-11-28T21:40:12.000Z"
-    },
-    {
-      "id": "arbeitnow-graduate-machine-learning-engineer-london-206001",
-      "title": "Graduate Machine Learning Engineer",
-      "company": "Algo1",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/algo1/graduate-machine-learning-engineer-london-206001",
-      "source": "Arbeitnow",
-      "tags": [
-        "Machine Learning"
-      ],
-      "posted": "2026-11-28T21:40:12.000Z"
-    },
-    {
-      "id": "arbeitnow-head-of-new-business-northern-europe-uk-north-america-london-200180",
-      "title": "Head of New Business | Northern Europe, UK & North America",
-      "company": "SoPost",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sopost/head-of-new-business-northern-europe-uk-north-america-london-200180",
-      "source": "Arbeitnow",
-      "tags": [
-        "Business Development"
-      ],
-      "posted": "2026-11-28T21:30:36.000Z"
     },
     {
       "id": "arbeitnow-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
@@ -788,18 +2236,6 @@
       "posted": "2026-11-28T19:04:26.729+00:00"
     },
     {
-      "id": "arbeitnow-remote-lead-data-engineer-active-sc-clearance-133815",
-      "title": "Lead Data Engineer (Active SC clearance)",
-      "company": "Akersystems",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815",
-      "source": "Arbeitnow",
-      "tags": [
-        "Delivery"
-      ],
-      "posted": "2026-11-28T18:55:18.000Z"
-    },
-    {
       "id": "arbeitnow-account-executive-new-business-paris-321140",
       "title": "Account Executive, New Business",
       "company": "Anaplan",
@@ -860,198 +2296,6 @@
       "posted": "2026-11-28T18:40:17.000Z"
     },
     {
-      "id": "arbeitnow-developer-advocate-united-kingdom-28241",
-      "title": "Developer Advocate",
-      "company": "Elevenlabs",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/developer-advocate-united-kingdom-28241",
-      "source": "Arbeitnow",
-      "tags": [
-        "Growth"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-translator-linguist-freelance-united-kingdom-60704",
-      "title": "Translator/Linguist (Freelance)",
-      "company": "Elevenlabs",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/translator-linguist-freelance-united-kingdom-60704",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering & Product"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-audiobook-specialists-freelance-united-kingdom-95305",
-      "title": "Audiobook Specialists (Freelance)",
-      "company": "Elevenlabs",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/audiobook-specialists-freelance-united-kingdom-95305",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering & Product"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-account-management-lead-uk-i-united-kingdom-159968",
-      "title": "Account Management Lead - UK/I",
-      "company": "Elevenlabs",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/account-management-lead-uk-i-united-kingdom-159968",
-      "source": "Arbeitnow",
-      "tags": [
-        "Revenue"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-dubbing-specialist-freelance-united-kingdom-129156",
-      "title": "Dubbing Specialist (Freelance)",
-      "company": "Elevenlabs",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/dubbing-specialist-freelance-united-kingdom-129156",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering & Product"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-full-stack-engineer-backend-leaning-united-kingdom-267196",
-      "title": "Full-Stack Engineer (Backend Leaning)",
-      "company": "Elevenlabs",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/full-stack-engineer-backend-leaning-united-kingdom-267196",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering & Product"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-paid-social-manager-united-kingdom-195216",
-      "title": "Senior Paid Social Manager",
-      "company": "Midnite",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/midnite/senior-paid-social-manager-united-kingdom-195216",
-      "source": "Arbeitnow",
-      "tags": [
-        "Growth"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-data-domain-expert-data-operations-belfast-178248",
-      "title": "Data Domain Expert – Data Operations",
-      "company": "9Fin",
-      "location": "Belfast",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/data-domain-expert-data-operations-belfast-178248",
-      "source": "Arbeitnow",
-      "tags": [
-        "Data Operations"
-      ],
-      "posted": "2026-11-28T18:40:16.000Z"
-    },
-    {
-      "id": "arbeitnow-product-engineer-backend-london-138621",
-      "title": "Product Engineer (Backend)",
-      "company": "V7Labs.com",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/v7labscom/product-engineer-backend-london-138621",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T18:40:15.000Z"
-    },
-    {
-      "id": "arbeitnow-legal-counsel-london-246702",
-      "title": "Legal Counsel",
-      "company": "Motorway",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/legal-counsel-london-246702",
-      "source": "Arbeitnow",
-      "tags": [
-        "Operations"
-      ],
-      "posted": "2026-11-28T18:40:15.000Z"
-    },
-    {
-      "id": "arbeitnow-computational-scientist-biologics-kings-cross-74067",
-      "title": "Computational Scientist, Biologics",
-      "company": "Boltz",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/boltz/computational-scientist-biologics-kings-cross-74067",
-      "source": "Arbeitnow",
-      "tags": [
-        "Science"
-      ],
-      "posted": "2026-11-28T18:40:15.000Z"
-    },
-    {
-      "id": "arbeitnow-product-manager-boltz-lab-api-kings-cross-295692",
-      "title": "Product Manager, Boltz Lab & API",
-      "company": "Boltz",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/boltz/product-manager-boltz-lab-api-kings-cross-295692",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T18:40:15.000Z"
-    },
-    {
-      "id": "arbeitnow-people-technology-manager-12-month-fixed-term-contract-london-77173",
-      "title": "People Technology Manager - 12 Month Fixed Term Contract",
-      "company": "Trainline",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/people-technology-manager-12-month-fixed-term-contract-london-77173",
-      "source": "Arbeitnow",
-      "tags": [
-        "People"
-      ],
-      "posted": "2026-11-28T18:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-android-engineer-london-489623",
-      "title": "Android Engineer",
-      "company": "Trainline",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/android-engineer-london-489623",
-      "source": "Arbeitnow",
-      "tags": [
-        "Technology"
-      ],
-      "posted": "2026-11-28T18:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-data-scientist-london-473749",
-      "title": "Senior Data Scientist",
-      "company": "Trainline",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/senior-data-scientist-london-473749",
-      "source": "Arbeitnow",
-      "tags": [
-        "Technology"
-      ],
-      "posted": "2026-11-28T18:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-head-of-direct-flexipay-credit-card-marketing-analytics-london-162568",
-      "title": "Head of Direct, FlexiPay & Credit Card (Marketing Analytics)",
-      "company": "Fundingcircle",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/head-of-direct-flexipay-credit-card-marketing-analytics-london-162568",
-      "source": "Arbeitnow",
-      "tags": [
-        "FlexiPay & Cards"
-      ],
-      "posted": "2026-11-28T18:40:14.000Z"
-    },
-    {
       "id": "arbeitnow-product-data-analyst-midcore-puzzle-games-internship-paris-342759",
       "title": "Product Data Analyst - Midcore & Puzzle Games - Internship",
       "company": "Voodoo",
@@ -1100,66 +2344,6 @@
       "posted": "2026-11-28T18:40:13.000Z"
     },
     {
-      "id": "arbeitnow-laser-cutting-process-technician-contract-london-87334",
-      "title": "Laser Cutting Process Technician (Contract)",
-      "company": "Olix",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/laser-cutting-process-technician-contract-london-87334",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T18:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-cleanroom-operations-manager-london-376960",
-      "title": "Cleanroom Operations Manager",
-      "company": "Olix",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/cleanroom-operations-manager-london-376960",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T18:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-talent-coordinator-london-495237",
-      "title": "Talent Coordinator",
-      "company": "Olix",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/talent-coordinator-london-495237",
-      "source": "Arbeitnow",
-      "tags": [
-        "Operations"
-      ],
-      "posted": "2026-11-28T18:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-accounts-payable-procurement-operations-specialist-london-58301",
-      "title": "Accounts Payable & Procurement Operations Specialist",
-      "company": "Olix",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/accounts-payable-procurement-operations-specialist-london-58301",
-      "source": "Arbeitnow",
-      "tags": [
-        "Finance"
-      ],
-      "posted": "2026-11-28T18:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-counsel-commercial-london-266730",
-      "title": "Senior Counsel, Commercial",
-      "company": "Olix",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/senior-counsel-commercial-london-266730",
-      "source": "Arbeitnow",
-      "tags": [
-        "Operations"
-      ],
-      "posted": "2026-11-28T18:40:13.000Z"
-    },
-    {
       "id": "arbeitnow-partnership-lead-french-market-paris-236144",
       "title": "Partnership Lead | French Market (Paris)",
       "company": "Lexroom",
@@ -1194,32 +2378,6 @@
         "Marketing"
       ],
       "posted": "2026-11-28T18:31:17.000Z"
-    },
-    {
-      "id": "arbeitnow-content-writer-b2b-saas-remote-eu-uk-london-134309",
-      "title": "Content Writer (B2B SaaS, Remote - EU/UK)",
-      "company": "SaaStorm",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/content-writer-b2b-saas-remote-eu-uk-london-134309",
-      "source": "Arbeitnow",
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "posted": "2026-11-28T18:30:43.000Z"
-    },
-    {
-      "id": "arbeitnow-organic-growth-strategist-b2b-saas-remote-eu-uk-london-199648",
-      "title": "Organic Growth Strategist (B2B SaaS, Remote - EU/UK)",
-      "company": "SaaStorm",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/organic-growth-strategist-b2b-saas-remote-eu-uk-london-199648",
-      "source": "Arbeitnow",
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "posted": "2026-11-28T18:30:43.000Z"
     },
     {
       "id": "arbeitnow-developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
@@ -1285,18 +2443,6 @@
         "CTO"
       ],
       "posted": "2026-11-28T16:20:16.000Z"
-    },
-    {
-      "id": "arbeitnow-infrastructure-engineering-manager-milton-keynes-279256",
-      "title": "Infrastructure Engineering Manager",
-      "company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
-      "location": "Milton Keynes",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/infrastructure-engineering-manager-milton-keynes-279256",
-      "source": "Arbeitnow",
-      "tags": [
-        "Corporate IT"
-      ],
-      "posted": "2026-11-28T15:55:22.000Z"
     },
     {
       "id": "arbeitnow-team-lead-of-data-science-analytics-security-amsterdam-383763",
@@ -1455,42 +2601,6 @@
       "posted": "2026-11-28T15:40:12.000Z"
     },
     {
-      "id": "arbeitnow-operations-delivery-lead-pension-bath-39923",
-      "title": "Operations delivery lead - Pension",
-      "company": "Seccl",
-      "location": "Bath",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/operations-delivery-lead-pension-bath-39923",
-      "source": "Arbeitnow",
-      "tags": [
-        "Operations"
-      ],
-      "posted": "2026-11-28T15:40:12.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-creative-social-london-440012",
-      "title": "Senior Creative, Social",
-      "company": "Jellyfish",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-creative-social-london-440012",
-      "source": "Arbeitnow",
-      "tags": [
-        "Creative"
-      ],
-      "posted": "2026-11-28T15:40:12.000Z"
-    },
-    {
-      "id": "arbeitnow-financial-auditor-product-methodology-london-326955",
-      "title": "Financial Auditor – Product & Methodology",
-      "company": "Cortea AI",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cortea-ai/financial-auditor-product-methodology-london-326955",
-      "source": "Arbeitnow",
-      "tags": [
-        "Auditing"
-      ],
-      "posted": "2026-11-28T15:40:12.000Z"
-    },
-    {
       "id": "arbeitnow-senior-staff-platform-engineer-berlin-329053",
       "title": "Senior/Staff Platform Engineer (m/f/x)",
       "company": "Cortea AI",
@@ -1575,30 +2685,6 @@
       "posted": "2026-11-28T15:40:11.000Z"
     },
     {
-      "id": "arbeitnow-area-director-commercial-sales-emea-london-236686",
-      "title": "Area Director, Commercial Sales (EMEA)",
-      "company": "Optro",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/optro/area-director-commercial-sales-emea-london-236686",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales"
-      ],
-      "posted": "2026-11-28T15:40:11.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-data-protection-engineer-backup-cyber-resilience-windsor-305079",
-      "title": "Senior Data Protection Engineer (Backup & Cyber Resilience)",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Windsor, Windsor and Maidenhead, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/swisspeak-partners-gmbh/senior-data-protection-engineer-backup-cyber-resilience-windsor-305079",
-      "source": "Arbeitnow",
-      "tags": [
-        "Data & AI"
-      ],
-      "posted": "2026-11-28T15:31:40.000Z"
-    },
-    {
       "id": "arbeitnow-software-project-manager-warehouse-management-zurich-224826",
       "title": "Software Project Manager (Warehouse Management)",
       "company": "SwissPeak Partners GmbH",
@@ -1669,18 +2755,6 @@
       "posted": "2026-11-28T09:52:50-05:00"
     },
     {
-      "id": "greenhouse-waymo-8380173",
-      "title": "Senior Signal Integrity and Power Integrity Engineer",
-      "company": "Waymo",
-      "location": "Mountain View, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8380173",
-      "source": "Greenhouse",
-      "tags": [
-        "Signal (83K)"
-      ],
-      "posted": "2026-11-28T09:52:41-05:00"
-    },
-    {
       "id": "arbeitnow-ki-business-analyst-financial-services-frankfurt-am-main-30448",
       "title": "KI Business Analyst Financial Services (m/w/d)",
       "company": "tomoro GmbH",
@@ -1732,30 +2806,6 @@
       "posted": "2026-11-28T13:00:49.000Z"
     },
     {
-      "id": "arbeitnow-remote-sr-regional-sales-manager-public-sector-eu-425971",
-      "title": "Sr Regional Sales Manager, Public Sector (EU)",
-      "company": "Minio",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/minio/remote-sr-regional-sales-manager-public-sector-eu-425971",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales - Global Enterprise"
-      ],
-      "posted": "2026-11-28T12:55:23.000Z"
-    },
-    {
-      "id": "arbeitnow-sr-enterprise-account-executive-87339",
-      "title": "Sr. Enterprise Account Executive",
-      "company": "Sentinellabs",
-      "location": "Unspecified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sentinellabs/sr-enterprise-account-executive-87339",
-      "source": "Arbeitnow",
-      "tags": [
-        "43600 Enterprise Sales - EMEA"
-      ],
-      "posted": "2026-11-28T12:55:21.000Z"
-    },
-    {
       "id": "arbeitnow-remote-account-executive-product-sales-specialist-saas-dach-497523",
       "title": "Account Executive, Product Sales Specialist (SAAS) - DACH",
       "company": "Rubrik",
@@ -1766,30 +2816,6 @@
         "Sales"
       ],
       "posted": "2026-11-28T12:55:19.000Z"
-    },
-    {
-      "id": "arbeitnow-digital-account-executive-technology-axicom-london-340361",
-      "title": "Digital Account Executive, Technology -  Axicom",
-      "company": "Axicom",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/axicom/digital-account-executive-technology-axicom-london-340361",
-      "source": "Arbeitnow",
-      "tags": [
-        "Digital Media - Axicom"
-      ],
-      "posted": "2026-11-28T12:55:18.000Z"
-    },
-    {
-      "id": "arbeitnow-research-data-expert-london-284040",
-      "title": "Research Data Expert",
-      "company": "Wehrtyou",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wehrtyou/research-data-expert-london-284040",
-      "source": "Arbeitnow",
-      "tags": [
-        "Data"
-      ],
-      "posted": "2026-11-28T12:55:18.000Z"
     },
     {
       "id": "arbeitnow-commercial-account-executive-neuilly-sur-seine-164022",
@@ -2276,32 +3302,6 @@
       "posted": "2026-11-28T09:31:46.000Z"
     },
     {
-      "id": "arbeitnow-remote-enterprise-account-executive-fr-bnl-se-berlin-381716",
-      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-381716",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "posted": "2026-11-28T09:31:44.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-enterprise-account-executive-uki-nordics-berlin-232661",
-      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-232661",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "posted": "2026-11-28T09:31:44.000Z"
-    },
-    {
       "id": "arbeitnow-remote-software-engineer-clinical-ai-devices-paris-414322",
       "title": "Software Engineer, Clinical AI Devices",
       "company": "DeepHealth",
@@ -2313,30 +3313,6 @@
         "Remote"
       ],
       "posted": "2026-11-28T09:31:44.000Z"
-    },
-    {
-      "id": "arbeitnow-enterprise-account-executive-dach-berlin-42285",
-      "title": "Enterprise Account Executive (DACH)",
-      "company": "ChurchDesk",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/churchdesk/enterprise-account-executive-dach-berlin-42285",
-      "source": "Arbeitnow",
-      "tags": [
-        "Revenue"
-      ],
-      "posted": "2026-11-28T09:31:42.000Z"
-    },
-    {
-      "id": "arbeitnow-devops-ml-engineer-munich-426412",
-      "title": "DevOps/ML Engineer (m/f/d)",
-      "company": "Machine Learning Reply",
-      "location": "Munich, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/devops-ml-engineer-munich-426412",
-      "source": "Arbeitnow",
-      "tags": [
-        "Machine Learning Engineering"
-      ],
-      "posted": "2026-11-28T09:31:42.000Z"
     },
     {
       "id": "arbeitnow-platform-devops-engineer-paris-290124",
@@ -2510,27 +3486,32 @@
       "posted": "2026-11-28T08:00:45.000Z"
     },
     {
-      "id": "arbeitnow-senior-backend-engineer-kotlin-cards-berlin-317120",
-      "title": "Senior Backend Engineer (Kotlin) - Cards",
-      "company": "SumUp",
-      "location": "Berlin, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/sumup/senior-backend-engineer-kotlin-cards-berlin-317120",
-      "source": "Arbeitnow",
-      "tags": [],
-      "posted": "2026-11-28T07:45:25.000Z"
+      "id": "remoteok-1138257",
+      "title": "Appointment Setter",
+      "company": "Convertros",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
+      "source": "RemoteOK",
+      "tags": [
+        "education",
+        "marketing",
+        "sales",
+        "full time",
+        "non tech"
+      ],
+      "posted": "2026-11-28T08:00:06+00:00"
     },
     {
-      "id": "arbeitnow-ehrenamtliche-r-mitarbeiterinnen-projektmanagement-stadtepartnerschaften-fur-live-peace-beckingen-318471",
-      "title": "Ehrenamtliche/r Mitarbeiter:innen Projektmanagement Städtepartnerschaften (m/w/d) für \"Live Peace\"",
-      "company": "Go For Climate e.V.",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/go-for-climate-ev/ehrenamtliche-r-mitarbeiterinnen-projektmanagement-stadtepartnerschaften-fur-live-peace-beckingen-318471",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138256",
+      "title": "Senior Account Manager â Environmental Analytical Services",
+      "company": "SGS",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256",
+      "source": "RemoteOK",
       "tags": [
-        "Remote",
-        "Business Development"
+        "sales"
       ],
-      "posted": "2026-11-28T07:30:51.000Z"
+      "posted": "2026-11-28T07:40:37+00:00"
     },
     {
       "id": "arbeitnow-junior-business-developer-romandie-healthtech-zurich-450019",
@@ -2545,6 +3526,18 @@
       "posted": "2026-11-28T07:30:50.000Z"
     },
     {
+      "id": "remoteok-1138255",
+      "title": "Clinical Account Executive, Oncology - Charlotte, NC",
+      "company": "AbbVie",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "posted": "2026-11-28T07:20:37+00:00"
+    },
+    {
       "id": "arbeitnow-quality-inspector-hengelo-5530",
       "title": "Quality Inspector",
       "company": "Destinusgroup",
@@ -2555,6 +3548,18 @@
         "Production & Manufacturing"
       ],
       "posted": "2026-11-28T07:20:12.000Z"
+    },
+    {
+      "id": "remoteok-1138254",
+      "title": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
+      "company": "AbbVie",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254",
+      "source": "RemoteOK",
+      "tags": [
+        "sales"
+      ],
+      "posted": "2026-11-28T07:00:45+00:00"
     },
     {
       "id": "arbeitnow-senior-embedded-linux-software-engineer-zurich-389672",
@@ -2569,18 +3574,6 @@
       "posted": "2026-11-28T06:55:18.000Z"
     },
     {
-      "id": "arbeitnow-forward-deployed-engineer-munich-241073",
-      "title": "Forward Deployed Engineer",
-      "company": "Auterion",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-241073",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T06:55:16.000Z"
-    },
-    {
       "id": "arbeitnow-remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
       "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
       "company": "QuBit Consulting & Solutions AG",
@@ -2592,42 +3585,6 @@
         "Remote"
       ],
       "posted": "2026-11-28T06:51:30.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-saas-healthcare-berlin-264597",
-      "title": "Senior Project Manager (m/w/d) – SaaS Healthcare",
-      "company": "Intus Workforce Solutions B.V.",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/intus-workforce-solutions-bv/senior-project-manager-saas-healthcare-berlin-264597",
-      "source": "Arbeitnow",
-      "tags": [
-        "Swisio"
-      ],
-      "posted": "2026-11-28T06:51:24.000Z"
-    },
-    {
-      "id": "arbeitnow-java-software-engineer-berlin-308317",
-      "title": "Java Software Engineer (m/w/d)",
-      "company": "Intus Workforce Solutions B.V.",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/intus-workforce-solutions-bv/java-software-engineer-berlin-308317",
-      "source": "Arbeitnow",
-      "tags": [
-        "Swisio"
-      ],
-      "posted": "2026-11-28T06:51:24.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-technical-partnerships-manager-corporate-travel-all-genders-berlin-463235",
-      "title": "(Senior) Technical Partnerships Manager  - Corporate Travel (all genders)",
-      "company": "Distribusion Technologies",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-technical-partnerships-manager-corporate-travel-all-genders-berlin-463235",
-      "source": "Arbeitnow",
-      "tags": [
-        "Partnerships"
-      ],
-      "posted": "2026-11-28T06:51:24.000Z"
     },
     {
       "id": "arbeitnow-stage-renovation-energetique-travaux-paris-396757",
@@ -2652,30 +3609,6 @@
       "posted": "2026-11-28T06:51:24.000Z"
     },
     {
-      "id": "arbeitnow-fachinformatiker-systemintegration-zell-305956",
-      "title": "Fachinformatiker Systemintegration (m/w/d)",
-      "company": "Lamm HR GmbH",
-      "location": "Zell, Rheinland-Pfalz, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/fachinformatiker-systemintegration-zell-305956",
-      "source": "Arbeitnow",
-      "tags": [
-        "IT"
-      ],
-      "posted": "2026-11-28T06:51:23.000Z"
-    },
-    {
-      "id": "arbeitnow-sps-programmierer-twincat-3-mannheim-360945",
-      "title": "SPS-Programmierer (m/w/d) Twincat-3",
-      "company": "Lamm HR GmbH",
-      "location": "Mannheim, Rheinland-Pfalz, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/sps-programmierer-twincat-3-mannheim-360945",
-      "source": "Arbeitnow",
-      "tags": [
-        "IT"
-      ],
-      "posted": "2026-11-28T06:51:23.000Z"
-    },
-    {
       "id": "arbeitnow-growth-marketing-project-manager-consultant-german-required-zurich-393176",
       "title": "Growth Marketing Project Manager / Consultant (German required)",
       "company": "what. AG",
@@ -2688,16 +3621,16 @@
       "posted": "2026-11-28T06:51:23.000Z"
     },
     {
-      "id": "arbeitnow-project-manager-hamburg-285210",
-      "title": "Project Manager (m/f/d)",
-      "company": "Statista",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/statista/project-manager-hamburg-285210",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138253",
+      "title": "Account Manager",
+      "company": "Veremark",
+      "location": "UK Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253",
+      "source": "RemoteOK",
       "tags": [
-        "Revenue"
+        "sales"
       ],
-      "posted": "2026-11-28T06:40:19.000Z"
+      "posted": "2026-11-28T06:40:39+00:00"
     },
     {
       "id": "arbeitnow-junior-data-ai-engineer-finance-amsterdam-39987",
@@ -2722,18 +3655,6 @@
         "Corporate Functions"
       ],
       "posted": "2026-11-28T06:40:15.000Z"
-    },
-    {
-      "id": "arbeitnow-working-student-finance-berlin-394263",
-      "title": "Working Student Finance (f/m/d)",
-      "company": "Moss",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/moss/working-student-finance-berlin-394263",
-      "source": "Arbeitnow",
-      "tags": [
-        "Enablement"
-      ],
-      "posted": "2026-11-28T06:40:14.000Z"
     },
     {
       "id": "arbeitnow-senior-forward-deployed-engineer-paris-152510",
@@ -2784,66 +3705,6 @@
       "posted": "2026-11-28T06:40:14.000Z"
     },
     {
-      "id": "arbeitnow-forward-deployed-engineer-berlin-424002",
-      "title": "Forward Deployed Engineer",
-      "company": "Rematiq Gmbh",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/forward-deployed-engineer-berlin-424002",
-      "source": "Arbeitnow",
-      "tags": [
-        "Tech"
-      ],
-      "posted": "2026-11-28T06:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-implementation-specialist-munich-114896",
-      "title": "Implementation Specialist",
-      "company": "Hawk",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/hawk/implementation-specialist-munich-114896",
-      "source": "Arbeitnow",
-      "tags": [
-        "Customer"
-      ],
-      "posted": "2026-11-28T06:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-senior-financial-systems-engineer-9820",
-      "title": "Senior Financial Systems Engineer (m/f/d)",
-      "company": "Berlitz",
-      "location": "Germany Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T06:40:11.000Z"
-    },
-    {
-      "id": "arbeitnow-key-account-success-consultant-berlin-321126",
-      "title": "Key Account Success Consultant (x/f/m)",
-      "company": "Doctolib",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/key-account-success-consultant-berlin-321126",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales"
-      ],
-      "posted": "2026-11-28T06:40:11.000Z"
-    },
-    {
-      "id": "arbeitnow-praktikum-sales-development-representative-sdr-hospital-sales-berlin-75330",
-      "title": "Praktikum Sales Development Representative (SDR) – Hospital Sales (x/f/m)",
-      "company": "Doctolib",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-sales-development-representative-sdr-hospital-sales-berlin-75330",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales"
-      ],
-      "posted": "2026-11-28T06:40:11.000Z"
-    },
-    {
       "id": "arbeitnow-senior-staff-ai-engineer-python-levallois-perret-69448",
       "title": "Senior/Staff AI Engineer - Python (x/f/m)",
       "company": "Doctolib",
@@ -2880,148 +3741,100 @@
       "posted": "2026-11-28T06:40:11.000Z"
     },
     {
-      "id": "arbeitnow-social-media-content-associate-levallois-perret-385442",
-      "title": "Social Media & Content Associate (x/f/m)",
-      "company": "Doctolib",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/social-media-content-associate-levallois-perret-385442",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138252",
+      "title": "Clinical Sales Representative",
+      "company": "Intuitive",
+      "location": "UK Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-sales-representative-intuitive-1138252",
+      "source": "RemoteOK",
       "tags": [
-        "Business Functions"
+        "sales"
       ],
-      "posted": "2026-11-28T06:40:11.000Z"
+      "posted": "2026-11-28T06:20:37+00:00"
     },
     {
-      "id": "arbeitnow-ai-engineer-intern-paris-levallois-perret-132709",
-      "title": "AI Engineer Intern (x/f/m) - Paris",
-      "company": "Doctolib",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138251",
+      "title": "Endoluminal Sales Representative",
+      "company": "Intuitive",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251",
+      "source": "RemoteOK",
       "tags": [
-        "Engineering"
+        "sales"
       ],
-      "posted": "2026-11-28T06:40:11.000Z"
+      "posted": "2026-11-28T06:00:45+00:00"
     },
     {
-      "id": "arbeitnow-stage-corporate-development-analyst-janvier-2027-levallois-perret-341808",
-      "title": "Stage - Corporate Development Analyst (x/f/m) - janvier 2027",
-      "company": "Doctolib",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/stage-corporate-development-analyst-janvier-2027-levallois-perret-341808",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138250",
+      "title": "Clinical Account Executive, Oncology - New Jersey",
+      "company": "AbbVie",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-new-jersey-abbvie-1138250",
+      "source": "RemoteOK",
       "tags": [
-        "Business Functions"
+        "sales"
       ],
-      "posted": "2026-11-28T06:40:11.000Z"
+      "posted": "2026-11-28T05:40:37+00:00"
     },
     {
-      "id": "arbeitnow-legal-intern-corporate-and-ma-6-months-paris-116466",
-      "title": "Legal Intern - Corporate and M&A (6 months)",
-      "company": "Qonto",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/qonto/legal-intern-corporate-and-ma-6-months-paris-116466",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138249",
+      "title": "Principal AI translation architect 200 languages Rust",
+      "company": "Travoom",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
+      "source": "RemoteOK",
       "tags": [
-        "Legal"
+        "marketing"
       ],
-      "posted": "2026-11-28T06:40:11.000Z"
+      "posted": "2026-11-28T05:20:44+00:00"
     },
     {
-      "id": "arbeitnow-staff-product-engineer-ai-core-remote-friendly-paris-397293",
-      "title": "Staff Product Engineer - AI Core - remote friendly",
-      "company": "Qonto",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/qonto/staff-product-engineer-ai-core-remote-friendly-paris-397293",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138248",
+      "title": "Virtual Sales Representative - Dermatology - Remote",
+      "company": "EVERSANA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248",
+      "source": "RemoteOK",
       "tags": [
-        "Tech & Data"
+        "sales"
       ],
-      "posted": "2026-11-28T06:40:11.000Z"
+      "posted": "2026-11-28T05:00:46+00:00"
     },
     {
-      "id": "arbeitnow-corporate-development-manager-paris-69522",
-      "title": "Corporate Development Manager",
-      "company": "Qonto",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/qonto/corporate-development-manager-paris-69522",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138247",
+      "title": "Pricing & Monetization Strategist / Manager",
+      "company": "The Nielsen Company",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247",
+      "source": "RemoteOK",
       "tags": [
-        "Finance & Strategy"
+        "sales"
       ],
-      "posted": "2026-11-28T06:40:11.000Z"
+      "posted": "2026-11-28T04:40:52+00:00"
     },
     {
-      "id": "arbeitnow-senior-ai-engineer-paris-215372",
-      "title": "Senior AI Engineer",
-      "company": "Qonto",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/qonto/senior-ai-engineer-paris-215372",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138246",
+      "title": "Commercial Business Development Manager - Syringes",
+      "company": "Gerresheimer",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246",
+      "source": "RemoteOK",
       "tags": [
-        "Product"
+        "sales"
       ],
-      "posted": "2026-11-28T06:40:11.000Z"
+      "posted": "2026-11-28T04:20:40+00:00"
     },
     {
-      "id": "arbeitnow-lead-architect-digital-assets-tokenization-paris-340971",
-      "title": "Lead Architect – Digital Assets & Tokenization",
-      "company": "Ant-Tech",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ant-tech/lead-architect-digital-assets-tokenization-paris-340971",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138245",
+      "title": "Senior Research Director, Customer Success",
+      "company": "NielsenIQ",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
+      "source": "RemoteOK",
       "tags": [
-        "Software Development"
+        "customer support"
       ],
-      "posted": "2026-11-28T05:00:29.000Z"
-    },
-    {
-      "id": "arbeitnow-manager-i-engineering-language-platform-paris-446877",
-      "title": "Manager I, Engineering - Language Platform",
-      "company": "Datadog",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-language-platform-paris-446877",
-      "source": "Arbeitnow",
-      "tags": [
-        "Leadership"
-      ],
-      "posted": "2026-11-28T03:55:25.000Z"
-    },
-    {
-      "id": "arbeitnow-it-working-student-munich-165542",
-      "title": "IT Working Student",
-      "company": "Kertos",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/kertos/it-working-student-munich-165542",
-      "source": "Arbeitnow",
-      "tags": [
-        "Product & Tech"
-      ],
-      "posted": "2026-11-28T03:43:08.000Z"
-    },
-    {
-      "id": "arbeitnow-account-executive-german-speaking-all-genders-munich-62972",
-      "title": "Account Executive - German Speaking (all genders)",
-      "company": "Kertos",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/kertos/account-executive-german-speaking-all-genders-munich-62972",
-      "source": "Arbeitnow",
-      "tags": [
-        "Growth"
-      ],
-      "posted": "2026-11-28T03:43:08.000Z"
-    },
-    {
-      "id": "arbeitnow-forward-deployed-engineer-intern-berlin-491734",
-      "title": "Forward Deployed Engineer (Intern)",
-      "company": "Lyceum",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lyceum/forward-deployed-engineer-intern-berlin-491734",
-      "source": "Arbeitnow",
-      "tags": [
-        "GTM"
-      ],
-      "posted": "2026-11-28T03:43:04.000Z"
+      "posted": "2026-11-28T04:00:45+00:00"
     },
     {
       "id": "arbeitnow-revenue-operations-manager-amsterdam-8571",
@@ -3036,64 +3849,16 @@
       "posted": "2026-11-28T03:43:03.000Z"
     },
     {
-      "id": "arbeitnow-remote-team-lead-customer-support-272017",
-      "title": "Team Lead Customer Support (f/m/d)",
-      "company": "plancraft",
-      "location": "Remote (within Germany)",
-      "url": "https://www.arbeitnow.com/jobs/companies/plancraft/remote-team-lead-customer-support-272017",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138244",
+      "title": "Senior Solution Engineer",
+      "company": "Snowflake",
+      "location": "UK Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
+      "source": "RemoteOK",
       "tags": [
-        "Customer Success"
+        "product"
       ],
-      "posted": "2026-11-28T03:43:02.000Z"
-    },
-    {
-      "id": "arbeitnow-staff-backend-engineer-search-features-apis-sabr-munich-460585",
-      "title": "Staff Backend Engineer - Search Features & APIs (SABR)",
-      "company": "Constructor",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T03:43:02.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-web-analyst-leipzig-435353",
-      "title": "(Senior) Web Analyst (f/m/d)",
-      "company": "Spread Group",
-      "location": "Leipzig, Sachsen, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/spread-group/senior-web-analyst-leipzig-435353",
-      "source": "Arbeitnow",
-      "tags": [
-        "Digital & Consumer Analytics"
-      ],
-      "posted": "2026-11-28T03:31:24.000Z"
-    },
-    {
-      "id": "arbeitnow-ingenieur-en-automatisme-h-f-besancon-369195",
-      "title": "Ingénieur en automatisme H/F",
-      "company": "RH Partners",
-      "location": "Besançon, Bourgogne-Franche-Comté, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/ingenieur-en-automatisme-h-f-besancon-369195",
-      "source": "Arbeitnow",
-      "tags": [
-        "Ingénierie"
-      ],
-      "posted": "2026-11-28T03:31:23.000Z"
-    },
-    {
-      "id": "arbeitnow-administrateur-systemes-et-reseaux-f-h-metz-342730",
-      "title": "Administrateur systèmes et réseaux f/h",
-      "company": "RH Partners",
-      "location": "Metz, Grand Est, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/administrateur-systemes-et-reseaux-f-h-metz-342730",
-      "source": "Arbeitnow",
-      "tags": [
-        "Informatique"
-      ],
-      "posted": "2026-11-28T03:31:23.000Z"
+      "posted": "2026-11-28T03:40:39+00:00"
     },
     {
       "id": "arbeitnow-interim-senior-analytics-engineer-powerbi-databricks-leiden-36214",
@@ -3130,30 +3895,6 @@
       "posted": "2026-11-28T03:31:22.000Z"
     },
     {
-      "id": "arbeitnow-senior-data-engineer-berlin-334230",
-      "title": "Senior Data Engineer (w/m/d)",
-      "company": "Arsipa GmbH",
-      "location": "Berlin, Berlin, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-berlin-334230",
-      "source": "Arbeitnow",
-      "tags": [
-        "Arsipa GmbH"
-      ],
-      "posted": "2026-11-28T03:31:18.000Z"
-    },
-    {
-      "id": "arbeitnow-ingenieur-innen-techniker-innen-und-werkstudent-innen-dorsten-23343",
-      "title": "Ingenieur_innen, Techniker_innen und Werkstudent_innen (m/w/d)",
-      "company": "Stadtverwaltung Dorsten",
-      "location": "Dorsten, Nordrhein-Westfalen, Deutschland",
-      "url": "https://www.arbeitnow.com/jobs/companies/stadtverwaltung-dorsten/ingenieur-innen-techniker-innen-und-werkstudent-innen-dorsten-23343",
-      "source": "Arbeitnow",
-      "tags": [
-        "Ingenieurwesen"
-      ],
-      "posted": "2026-11-28T03:31:18.000Z"
-    },
-    {
       "id": "arbeitnow-senior-manager-fitness-club-volketswil-167408",
       "title": "Senior Manager Fitness Club (m/w/d)",
       "company": "PureGym AG",
@@ -3166,16 +3907,16 @@
       "posted": "2026-11-28T03:31:17.000Z"
     },
     {
-      "id": "arbeitnow-transaction-services-manager-senior-manager-frankfurt-am-main-162048",
-      "title": "Transaction Services Manager - Senior Manager",
-      "company": "EIGHT ADVISORY SAS",
-      "location": "Frankfurt am Main, Hesse, Allemagne",
-      "url": "https://www.arbeitnow.com/jobs/companies/eight-advisory-sas/transaction-services-manager-senior-manager-frankfurt-am-main-162048",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138243",
+      "title": "Commercial Counsel - Germany",
+      "company": "ElevenLabs",
+      "location": "Europe",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243",
+      "source": "RemoteOK",
       "tags": [
-        "TS - Transaction Services"
+        "other"
       ],
-      "posted": "2026-11-28T03:31:16.000Z"
+      "posted": "2026-11-28T03:20:39+00:00"
     },
     {
       "id": "arbeitnow-data-engineer-intern-zurich-496199",
@@ -3190,66 +3931,6 @@
       "posted": "2026-11-28T03:07:39.000Z"
     },
     {
-      "id": "arbeitnow-vo2-force-senior-ui-designer-design-system-ios-paris-france-199870",
-      "title": "[VO2 FORCE] - Senior UI Designer – Design System iOS",
-      "company": "VO2 Group",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-senior-ui-designer-design-system-ios-paris-france-199870",
-      "source": "Arbeitnow",
-      "tags": [
-        "VO2 Force"
-      ],
-      "posted": "2026-11-28T03:07:36.000Z"
-    },
-    {
-      "id": "arbeitnow-vo2-force-senior-product-designer-ui-paris-france-93937",
-      "title": "[VO2 FORCE] - Senior Product Designer – UI",
-      "company": "VO2 Group",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-senior-product-designer-ui-paris-france-93937",
-      "source": "Arbeitnow",
-      "tags": [
-        "VO2 Force"
-      ],
-      "posted": "2026-11-28T03:07:36.000Z"
-    },
-    {
-      "id": "arbeitnow-vo2-force-chef-de-projet-senior-luxe-retail-paris-france-67284",
-      "title": "[VO2 Force] - Chef de projet Senior (Luxe/ Retail)",
-      "company": "VO2 Group",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-chef-de-projet-senior-luxe-retail-paris-france-67284",
-      "source": "Arbeitnow",
-      "tags": [
-        "VO2 Force"
-      ],
-      "posted": "2026-11-28T03:07:36.000Z"
-    },
-    {
-      "id": "arbeitnow-vo2-finance-architecte-dentreprise-ia-agentic-paris-france-103767",
-      "title": "[VO2 Finance] - Architecte d'entreprise IA Agentic",
-      "company": "VO2 Group",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-finance-architecte-dentreprise-ia-agentic-paris-france-103767",
-      "source": "Arbeitnow",
-      "tags": [
-        "VO2 Finance"
-      ],
-      "posted": "2026-11-28T03:07:36.000Z"
-    },
-    {
-      "id": "arbeitnow-remote-senior-data-scientist-118803",
-      "title": "Senior Data Scientist (m/f/d)",
-      "company": "Sport Alliance GmbH",
-      "location": "Remote (Germany)",
-      "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-      "source": "Arbeitnow",
-      "tags": [
-        "Data Operations"
-      ],
-      "posted": "2026-11-28T03:07:35.000Z"
-    },
-    {
       "id": "arbeitnow-remote-accounts-payable-intern-268421",
       "title": "Accounts Payable Intern",
       "company": "SwissBorg",
@@ -3262,52 +3943,16 @@
       "posted": "2026-11-28T03:07:34.000Z"
     },
     {
-      "id": "arbeitnow-senior-account-executive-automotive-dusseldorf-168804",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
-      "location": "Dusseldorf",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-dusseldorf-168804",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138242",
+      "title": "Talent Operations Specialist",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+      "source": "RemoteOK",
       "tags": [
-        "Growth - Germany"
+        "exec"
       ],
-      "posted": "2026-11-28T03:07:31.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-account-executive-automotive-munich-394859",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-munich-394859",
-      "source": "Arbeitnow",
-      "tags": [
-        "Growth - Germany"
-      ],
-      "posted": "2026-11-28T03:07:31.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-account-executive-automotive-cologne-426858",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
-      "location": "Cologne",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-cologne-426858",
-      "source": "Arbeitnow",
-      "tags": [
-        "Growth - Germany"
-      ],
-      "posted": "2026-11-28T03:07:31.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-account-executive-automotive-berlin-281715",
-      "title": "Senior Account Executive - Automotive",
-      "company": "Infinit",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/infinit/senior-account-executive-automotive-berlin-281715",
-      "source": "Arbeitnow",
-      "tags": [
-        "Growth - Germany"
-      ],
-      "posted": "2026-11-28T03:07:31.000Z"
+      "posted": "2026-11-28T03:00:48+00:00"
     },
     {
       "id": "greenhouse-waymo-8353664",
@@ -3322,6 +3967,54 @@
       "posted": "2026-11-27T21:45:25-05:00"
     },
     {
+      "id": "remoteok-1138241",
+      "title": "Senior Product Manager, Custody",
+      "company": "Paxos",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "posted": "2026-11-28T02:40:39+00:00"
+    },
+    {
+      "id": "remoteok-1138240",
+      "title": "Logistics Analyst",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+      "source": "RemoteOK",
+      "tags": [
+        "other"
+      ],
+      "posted": "2026-11-28T02:20:38+00:00"
+    },
+    {
+      "id": "remoteok-1138239",
+      "title": "Senior Software Engineer, Cloud Networking",
+      "company": "Vultr",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "source": "RemoteOK",
+      "tags": [
+        "devops"
+      ],
+      "posted": "2026-11-28T02:00:47+00:00"
+    },
+    {
+      "id": "remoteok-1138238",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "company": "Truelogic Software",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "posted": "2026-11-28T01:40:41+00:00"
+    },
+    {
       "id": "greenhouse-spacex-8964443002",
       "title": "Starlink Aviation Integration Technician - 2nd Shift",
       "company": "SpaceX",
@@ -3332,6 +4025,30 @@
         "Starlink Aviation Production - Redmond"
       ],
       "posted": "2026-11-27T20:25:08-05:00"
+    },
+    {
+      "id": "remoteok-1138237",
+      "title": "Senior Data Engineer - Real Estate",
+      "company": "Truelogic Software",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "posted": "2026-11-28T01:20:38+00:00"
+    },
+    {
+      "id": "remoteok-1138236",
+      "title": "Senior Data Engineer - Real Estate - Brazil",
+      "company": "Truelogic Software",
+      "location": "Latin America",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+      "source": "RemoteOK",
+      "tags": [
+        "exec"
+      ],
+      "posted": "2026-11-28T01:00:48+00:00"
     },
     {
       "id": "arbeitnow-ai-architect-zurich-258754",
@@ -3358,16 +4075,16 @@
       "posted": "2026-11-28T00:55:29.000Z"
     },
     {
-      "id": "arbeitnow-senior-backend-engineer-clickpipes-platform-berlin-352261",
-      "title": "Senior Backend Engineer - ClickPipes Platform",
-      "company": "Clickhouse",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/clickhouse/senior-backend-engineer-clickpipes-platform-berlin-352261",
-      "source": "Arbeitnow",
+      "id": "remoteok-1138235",
+      "title": "Lead Product Manager, Financial Institutions",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
+      "source": "RemoteOK",
       "tags": [
-        "Engineering"
+        "product"
       ],
-      "posted": "2026-11-28T00:40:16.000Z"
+      "posted": "2026-11-28T00:40:38+00:00"
     },
     {
       "id": "arbeitnow-senior-business-development-representative-netherlands-amsterdam-223523",
@@ -3380,114 +4097,6 @@
         "Go To Market"
       ],
       "posted": "2026-11-28T00:40:15.000Z"
-    },
-    {
-      "id": "arbeitnow-hr-business-partner-munich-497644",
-      "title": "HR Business Partner (m/f/d)",
-      "company": "Roadsurfer",
-      "location": "Munich Office",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hr-business-partner-munich-497644",
-      "source": "Arbeitnow",
-      "tags": [
-        "People & Culture"
-      ],
-      "posted": "2026-11-28T00:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-stuttgart-karlsruhe-heidelberg-korntal-munchingen-277566",
-      "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Stuttgart/Karlsruhe/Heidelberg",
-      "company": "Roadsurfer",
-      "location": "Stuttgart",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-stuttgart-karlsruhe-heidelberg-korntal-munchingen-277566",
-      "source": "Arbeitnow",
-      "tags": [
-        "Maintenance & Repair"
-      ],
-      "posted": "2026-11-28T00:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-kfz-technikerin-auch-fur-quereinsteigerinnen-campervans-stuttgart-karlsruhe-heidelberg-korntal-munchingen-356866",
-      "title": "Kfz-Techniker:in (m/w/d) – auch für Quereinsteiger:innen – Campervans Stuttgart/Karlsruhe/Heidelberg",
-      "company": "Roadsurfer",
-      "location": "Stuttgart",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-technikerin-auch-fur-quereinsteigerinnen-campervans-stuttgart-karlsruhe-heidelberg-korntal-munchingen-356866",
-      "source": "Arbeitnow",
-      "tags": [
-        "Maintenance & Repair"
-      ],
-      "posted": "2026-11-28T00:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-kfz-technikerin-auch-fur-quereinsteigerinnen-campervans-nurnberg-regensburg-furth-478565",
-      "title": "Kfz-Techniker:in (m/w/d) – auch für Quereinsteiger:innen – Campervans Nürnberg/Regensburg",
-      "company": "Roadsurfer",
-      "location": "Nürnberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-technikerin-auch-fur-quereinsteigerinnen-campervans-nurnberg-regensburg-furth-478565",
-      "source": "Arbeitnow",
-      "tags": [
-        "Maintenance & Repair"
-      ],
-      "posted": "2026-11-28T00:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-nurnberg-regensburg-furth-26622",
-      "title": "Kfz-Mechatroniker:in / Kfz-Mechaniker:in (m/w/d) – Campervan-Flotte Nürnberg/Regensburg",
-      "company": "Roadsurfer",
-      "location": "Nürnberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/kfz-mechatronikerin-kfz-mechanikerin-campervan-flotte-nurnberg-regensburg-furth-26622",
-      "source": "Arbeitnow",
-      "tags": [
-        "Maintenance & Repair"
-      ],
-      "posted": "2026-11-28T00:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-duisburg-station-service-specialist-216839",
-      "title": "DUISBURG - Station Service Specialist (m/w/d)",
-      "company": "Roadsurfer",
-      "location": "Duisburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/duisburg-station-service-specialist-216839",
-      "source": "Arbeitnow",
-      "tags": [
-        "Regional Station Management Europe"
-      ],
-      "posted": "2026-11-28T00:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-duisburg-kundenservice-allrounder-296484",
-      "title": "DUISBURG - Kundenservice & Allrounder (m/w/d)",
-      "company": "Roadsurfer",
-      "location": "Duisburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/duisburg-kundenservice-allrounder-296484",
-      "source": "Arbeitnow",
-      "tags": [
-        "Regional Station Management Europe"
-      ],
-      "posted": "2026-11-28T00:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-avionics-system-engineer-munich-329071",
-      "title": "Senior Avionics System Engineer",
-      "company": "The Exploration Company",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-avionics-system-engineer-munich-329071",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T00:40:13.000Z"
-    },
-    {
-      "id": "arbeitnow-avionics-system-engineer-navigation-sensors-munich-321895",
-      "title": "Avionics System Engineer - Navigation Sensors",
-      "company": "The Exploration Company",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/avionics-system-engineer-navigation-sensors-munich-321895",
-      "source": "Arbeitnow",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-28T00:40:13.000Z"
     },
     {
       "id": "arbeitnow-stage-fitting-quality-control-s-hertogenbosch-149215",
@@ -3514,6 +4123,18 @@
       "posted": "2026-11-28T00:31:28.000Z"
     },
     {
+      "id": "remoteok-1138234",
+      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+      "company": "Hopper",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
+      "source": "RemoteOK",
+      "tags": [
+        "product"
+      ],
+      "posted": "2026-11-28T00:20:44+00:00"
+    },
+    {
       "id": "arbeitnow-cloud-platform-engineer-geneva-457427",
       "title": "Cloud Platform Engineer",
       "company": "Sonarsource",
@@ -3524,6 +4145,30 @@
         "Platform"
       ],
       "posted": "2026-11-28T00:06:56.000Z"
+    },
+    {
+      "id": "remoteok-1138233",
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "posted": "2026-11-28T00:00:44+00:00"
+    },
+    {
+      "id": "remoteok-1138232",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "location": "UK Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "source": "RemoteOK",
+      "tags": [
+        "programming"
+      ],
+      "posted": "2026-11-27T23:40:34+00:00"
     },
     {
       "id": "arbeitnow-design-engineer-zurich-402663",
@@ -3892,42 +4537,6 @@
       "company": "Harmattan Ai",
       "location": "Lausanne",
       "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/gnc-engineer-intern-robust-rl-lausanne-300382",
-      "source": "Arbeitnow",
-      "tags": [
-        "R&D"
-      ],
-      "posted": "2026-11-27T18:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-inertial-navigation-engineer-intern-lausanne-78677",
-      "title": "Inertial Navigation Engineer Intern",
-      "company": "Harmattan Ai",
-      "location": "Lausanne",
-      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/inertial-navigation-engineer-intern-lausanne-78677",
-      "source": "Arbeitnow",
-      "tags": [
-        "R&D"
-      ],
-      "posted": "2026-11-27T18:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-flight-mechanics-engineer-system-identification-zurich-109047",
-      "title": "Flight Mechanics Engineer - System Identification",
-      "company": "Harmattan Ai",
-      "location": "Zurich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-zurich-109047",
-      "source": "Arbeitnow",
-      "tags": [
-        "R&D"
-      ],
-      "posted": "2026-11-27T18:40:14.000Z"
-    },
-    {
-      "id": "arbeitnow-software-engineer-mission-execution-lausanne-304739",
-      "title": "Software Engineer - Mission Execution",
-      "company": "Harmattan Ai",
-      "location": "Lausanne",
-      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/software-engineer-mission-execution-lausanne-304739",
       "source": "Arbeitnow",
       "tags": [
         "R&D"
@@ -4410,42 +5019,6 @@
         "AI Guard"
       ],
       "posted": "2026-11-27T09:55:23.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-security-engineer-ai-application-security-amsterdam-482827",
-      "title": "Senior Security Engineer, AI & Application Security",
-      "company": "Datasnipper",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-security-engineer-ai-application-security-amsterdam-482827",
-      "source": "Arbeitnow",
-      "tags": [
-        "Finance & Operations"
-      ],
-      "posted": "2026-11-27T09:40:25.000Z"
-    },
-    {
-      "id": "arbeitnow-frontend-engineer-eindhoven-355284",
-      "title": "Frontend Engineer",
-      "company": "Aim Solutions",
-      "location": "Headquarter",
-      "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/frontend-engineer-eindhoven-355284",
-      "source": "Arbeitnow",
-      "tags": [
-        "Development & Engineering"
-      ],
-      "posted": "2026-11-27T09:40:25.000Z"
-    },
-    {
-      "id": "arbeitnow-senior-revenue-operations-manager-amsterdam-20459",
-      "title": "Senior Revenue Operations Manager",
-      "company": "Perk",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/perk/senior-revenue-operations-manager-amsterdam-20459",
-      "source": "Arbeitnow",
-      "tags": [
-        "Sales"
-      ],
-      "posted": "2026-11-27T09:40:19.000Z"
     },
     {
       "id": "remoteok-1138227",
@@ -5151,174 +5724,6 @@
       "source": "Amazon",
       "tags": [
         "Operations, IT, & Support Engineering"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615682",
-      "title": "CTL-Quick Commerce Last Mile,  GSF Prime Now",
-      "company": "Amazon",
-      "location": "Visakhapatnam, Andhra Pradesh, IND",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615682/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615705",
-      "title": "Program Manager- ACES, IN AMZL",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615705/apply",
-      "source": "Amazon",
-      "tags": [
-        "Supply Chain/Transportation Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615655",
-      "title": "Logistics Internship program, AWS Data Center ",
-      "company": "Amazon",
-      "location": "Selangor, MYS",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615655/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615657",
-      "title": "Sr.FinOps Analyst -AP, AP - Expense Audit Team",
-      "company": "Amazon",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615657/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615653",
-      "title": "エリアマネージャー, Merch on Demand",
-      "company": "Amazon",
-      "location": "Zama-shi, Kanagawa, JPN",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615653/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615650",
-      "title": "2027 Graduate Area Manager, Operations",
-      "company": "Amazon",
-      "location": "Perth, Western Australia, AUS",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615650/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615649",
-      "title": "Technical Account Manager-ISV, ES - APJC - ANZ",
-      "company": "Amazon",
-      "location": "Sydney, New South Wales, AUS",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615649/apply",
-      "source": "Amazon",
-      "tags": [
-        "Solutions Architect"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615631",
-      "title": "Program Manager (L4)",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615631/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615885",
-      "title": "Site Leader Super Stores, Sub Same Day",
-      "company": "Amazon",
-      "location": "Osasco, Sao Paulo, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615885/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615890",
-      "title": "Area Manager, Sub Same Day Operations",
-      "company": "Amazon",
-      "location": "Osasco, Sao Paulo, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615890/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615880",
-      "title": "Area Manager, Super Stores Operations",
-      "company": "Amazon",
-      "location": "Osasco, Sao Paulo, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615880/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615873",
-      "title": "Site leader, Sub Same Day Operations",
-      "company": "Amazon",
-      "location": "Osasco, Sao Paulo, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615873/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10616014",
-      "title": "Técnico/a de Mantenimiento, DCC Communities ",
-      "company": "Amazon",
-      "location": "Queretaro, Queretaro, MEX",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10616014/apply",
-      "source": "Amazon",
-      "tags": [
-        "Facilities, Maintenance, & Real Estate"
-      ],
-      "posted": "November 27, 2026"
-    },
-    {
-      "id": "amazon-10615942",
-      "title": "Program Manager I, S&OP EF Forecasting, S&OP",
-      "company": "Amazon",
-      "location": "Mexico City, Mexico City, MEX",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615942/apply",
-      "source": "Amazon",
-      "tags": [
-        "Supply Chain/Transportation Management"
       ],
       "posted": "November 27, 2026"
     },
@@ -6485,90 +6890,6 @@
         "Product Security - Starlink"
       ],
       "posted": "2026-11-25T19:04:10-05:00"
-    },
-    {
-      "id": "amazon-10615588",
-      "title": "Programa Jovem Aprendiz Administrativo, São Paulo - SP",
-      "company": "Amazon",
-      "location": "Sao Paulo, Sao Paulo, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615588/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 26, 2026"
-    },
-    {
-      "id": "amazon-10615587",
-      "title": "Work Based Learning Program Data Center Operations Technician",
-      "company": "Amazon",
-      "location": "Boardman, Oregon, USA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615587/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 26, 2026"
-    },
-    {
-      "id": "amazon-10615586",
-      "title": "Programa Jovem Aprendiz Administrativo, Bayeux - PB",
-      "company": "Amazon",
-      "location": "Bayeux, Paraiba, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615586/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 26, 2026"
-    },
-    {
-      "id": "amazon-10615597",
-      "title": "Programa Jovem Aprendiz Administrativo, Hidrolândia - GO",
-      "company": "Amazon",
-      "location": "Hidrolândia, Goias, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615597/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 26, 2026"
-    },
-    {
-      "id": "amazon-10615598",
-      "title": "Programa Jovem Aprendiz Administrativo, Brasília - DF",
-      "company": "Amazon",
-      "location": "Brasilia, Distrito Federal, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615598/apply",
-      "source": "Amazon",
-      "tags": [
-        "Administrative Support"
-      ],
-      "posted": "November 26, 2026"
-    },
-    {
-      "id": "amazon-10615577",
-      "title": "Estágio em Operações - Ribeirão das Neves - MG, Amazon University Talent Acquisition ",
-      "company": "Amazon",
-      "location": "Ribeirão das Neves, Minas Gerais, BRA",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615577/apply",
-      "source": "Amazon",
-      "tags": [
-        "Fulfillment & Operations Management"
-      ],
-      "posted": "November 26, 2026"
-    },
-    {
-      "id": "amazon-10615431",
-      "title": "Senior UX/Product Researcher, EU INTech Experience",
-      "company": "Amazon",
-      "location": "Luxembourg, LUX",
-      "url": "https://www.amazon.jobshttps://account.amazon.jobs/jobs/10615431/apply",
-      "source": "Amazon",
-      "tags": [
-        "Design"
-      ],
-      "posted": "November 26, 2026"
     },
     {
       "id": "greenhouse-rocketlab-8058455003",
@@ -44299,30 +44620,6 @@
       "posted": "2026-11-25T14:01:57.723+00:00"
     },
     {
-      "id": "remoteok-1138146",
-      "title": "Creative Director",
-      "company": "Luxury Presence",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T14:01:01+00:00"
-    },
-    {
-      "id": "remoteok-1138145",
-      "title": "Account Executive",
-      "company": "IDMWORKS",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T14:00:56+00:00"
-    },
-    {
       "id": "greenhouse-spire-8398708",
       "title": "North America End User Technology Lead",
       "company": "Spire",
@@ -44333,102 +44630,6 @@
         "Business Operations"
       ],
       "posted": "2026-11-25T08:54:48-05:00"
-    },
-    {
-      "id": "remoteok-1138144",
-      "title": "Lifecycle Marketing Manager",
-      "company": "Lifeforce",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T13:40:34+00:00"
-    },
-    {
-      "id": "remoteok-1138143",
-      "title": "Director of Sales, North America",
-      "company": "Insider One",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-sales-north-america-insider-one-1138143",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T13:40:30+00:00"
-    },
-    {
-      "id": "remoteok-1138142",
-      "title": "Regional Sales Manager (Automotive Software Sales)",
-      "company": "Keyloop",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-automotive-software-sales-keyloop-1138142",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T13:20:33+00:00"
-    },
-    {
-      "id": "remoteok-1138141",
-      "title": "Enterprise Sales Executive",
-      "company": "Loadsmart",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-executive-loadsmart-1138141",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T13:20:29+00:00"
-    },
-    {
-      "id": "remoteok-1138140",
-      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Data",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T13:00:35+00:00"
-    },
-    {
-      "id": "remoteok-1138139",
-      "title": "Enterprise Account Executive - Southeast",
-      "company": "agiloft",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-southeast-agiloft-1138139",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T13:00:32+00:00"
-    },
-    {
-      "id": "remoteok-1138138",
-      "title": "Sr. Manager, Revenue Enablement",
-      "company": "Secure Code Warrior",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-revenue-enablement-secure-code-warrior-1138138",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T12:40:29+00:00"
-    },
-    {
-      "id": "remoteok-1138137",
-      "title": "Channel Manager, North America Midwest (with LATAM Partner Coverage)",
-      "company": "Secure Code Warrior",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-channel-manager-north-america-midwest-with-latam-partner-coverage-secure-code-warrior-1138137",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T12:40:28+00:00"
     },
     {
       "id": "ashby-openai-6c88bfaa-7f1b-4175-82f1-6d484a516ca8",
@@ -44443,54 +44644,6 @@
       "posted": "2026-11-25T12:32:24.459+00:00"
     },
     {
-      "id": "remoteok-1138136",
-      "title": "Regional Account Manager - Canada (Technical/Cybersecurity)",
-      "company": "zimperium",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-account-manager-canada-technical-cybersecurity-zimperium-1138136",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T12:20:30+00:00"
-    },
-    {
-      "id": "remoteok-1138135",
-      "title": "Account Manager",
-      "company": "Everbridge",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-manager-everbridge-1138135",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T12:20:26+00:00"
-    },
-    {
-      "id": "remoteok-1138134",
-      "title": "Federal Account Executive",
-      "company": "Metabase",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-federal-account-executive-metabase-1138134",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T12:00:47+00:00"
-    },
-    {
-      "id": "remoteok-1138133",
-      "title": "B2B Sales Representative (Legal Industry) Part-time | 21428",
-      "company": "Wing",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-b2b-sales-representative-legal-industry-part-time-21428-wing-1138133",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T12:00:44+00:00"
-    },
-    {
       "id": "greenhouse-andurilindustries-5308296007",
       "title": "Flight Test Engineer UAE, Omen",
       "company": "Anduril Industries",
@@ -44501,30 +44654,6 @@
         "Tech Maneuver Dominance Div Engineering : Air Maneuver Engineering : MD - SEIT"
       ],
       "posted": "2026-11-25T06:44:18-05:00"
-    },
-    {
-      "id": "remoteok-1138132",
-      "title": "Account Executive I - 1096 (Remote)",
-      "company": "Lightcast",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-i-1096-remote-lightcast-1138132",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T11:40:44+00:00"
-    },
-    {
-      "id": "remoteok-1138131",
-      "title": "Enterprise  Account Executive - (Illinois, Wisconsin, Indiana and Michigan)",
-      "company": "Sonatype",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-illinois-wisconsin-indiana-and-michigan-sonatype-1138131",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T11:40:27+00:00"
     },
     {
       "id": "remotive-2091212",
@@ -44543,30 +44672,6 @@
         "responsive"
       ],
       "posted": "2026-11-25T11:26:35"
-    },
-    {
-      "id": "remoteok-1138130",
-      "title": "SEO Manager (Remote)",
-      "company": "Silverback Strategies",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-seo-manager-remote-silverback-strategies-1138130",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T11:20:28+00:00"
-    },
-    {
-      "id": "remoteok-1138129",
-      "title": "Senior SEO Manager (Remote)",
-      "company": "Silverback Strategies",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-seo-manager-remote-silverback-strategies-1138129",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T11:20:27+00:00"
     },
     {
       "id": "ashby-cognition-0ad5c578-71c4-47aa-b0b3-6c79a6343c96",
@@ -44605,54 +44710,6 @@
       "posted": "2026-11-25T11:02:13.137+00:00"
     },
     {
-      "id": "remoteok-1138128",
-      "title": "Senior Paid Media Manager (Remote)",
-      "company": "Silverback Strategies",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-paid-media-manager-remote-silverback-strategies-1138128",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T11:00:31+00:00"
-    },
-    {
-      "id": "remoteok-1138127",
-      "title": "Commercial Account Executive",
-      "company": "Apryse",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-apryse-1138127",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T11:00:28+00:00"
-    },
-    {
-      "id": "remoteok-1138126",
-      "title": "Paid Media Specialist",
-      "company": "Kinsta",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T10:40:30+00:00"
-    },
-    {
-      "id": "remoteok-1138125",
-      "title": "Regional Vice President, Field Sales",
-      "company": "Saviynt",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-field-sales-saviynt-1138125",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T10:40:27+00:00"
-    },
-    {
       "id": "ashby-supabase-62ad3b86-3a18-435a-ab29-dc62b77154e5",
       "title": "Product Security Engineer",
       "company": "Supabase",
@@ -44665,30 +44722,6 @@
       "posted": "2026-11-25T10:22:02.493+00:00"
     },
     {
-      "id": "remoteok-1138124",
-      "title": "North America Alliance and Partnerships Director (Remote)",
-      "company": "Vendavo",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-north-america-alliance-and-partnerships-director-remote-vendavo-1138124",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T10:20:29+00:00"
-    },
-    {
-      "id": "remoteok-1138123",
-      "title": "Alliance Manager III, Public Sector (R-20221)",
-      "company": "Dun & Bradstreet",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-alliance-manager-iii-public-sector-r-20221-dun-bradstreet-1138123",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T10:20:26+00:00"
-    },
-    {
       "id": "greenhouse-andurilindustries-5307815007",
       "title": "Test Director UAE, Omen",
       "company": "Anduril Industries",
@@ -44699,30 +44732,6 @@
         "Tech Maneuver Dominance Div Engineering : Air Maneuver Engineering : MD - SEIT"
       ],
       "posted": "2026-11-25T05:12:08-05:00"
-    },
-    {
-      "id": "remoteok-1138122",
-      "title": "Client Acquisitions Specialist, Inside Sales",
-      "company": "Koala Health",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-client-acquisitions-specialist-inside-sales-koala-health-1138122",
-      "source": "RemoteOK",
-      "tags": [
-        "sales"
-      ],
-      "posted": "2026-11-25T10:00:30+00:00"
-    },
-    {
-      "id": "remoteok-1138121",
-      "title": "Associate Director of Field Marketing - Quality Cloud - Europe",
-      "company": "Veeva Systems",
-      "location": "UK Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-field-marketing-quality-cloud-europe-veeva-systems-1138121",
-      "source": "RemoteOK",
-      "tags": [
-        "marketing"
-      ],
-      "posted": "2026-11-25T10:00:26+00:00"
     },
     {
       "id": "greenhouse-rocketlab-7983109003",
@@ -93795,11 +93804,11 @@
       "posted": "2026-11-12T16:59:24-05:00"
     },
     {
-      "id": "greenhouse-waymo-8231377",
+      "id": "greenhouse-waymo-8044544",
       "title": "Network Operations Manager",
       "company": "Waymo",
-      "location": "Austin, TX, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8231377",
+      "location": "Mountain View CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8044544",
       "source": "Greenhouse",
       "tags": [
         "IT (6D3)"
@@ -93807,11 +93816,11 @@
       "posted": "2026-11-12T16:59:24-05:00"
     },
     {
-      "id": "greenhouse-waymo-8044544",
+      "id": "greenhouse-waymo-8231377",
       "title": "Network Operations Manager",
       "company": "Waymo",
-      "location": "Mountain View CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8044544",
+      "location": "Austin, TX, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8231377",
       "source": "Greenhouse",
       "tags": [
         "IT (6D3)"
@@ -93915,11 +93924,11 @@
       "posted": "2026-11-12T16:59:24-05:00"
     },
     {
-      "id": "greenhouse-waymo-8247216",
+      "id": "greenhouse-waymo-8247352",
       "title": "People Strategy Manager",
       "company": "Waymo",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8247216",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8247352",
       "source": "Greenhouse",
       "tags": [
         "HR (67F)"
@@ -93927,11 +93936,11 @@
       "posted": "2026-11-12T16:59:24-05:00"
     },
     {
-      "id": "greenhouse-waymo-8247352",
+      "id": "greenhouse-waymo-8247216",
       "title": "People Strategy Manager",
       "company": "Waymo",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8247352",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8247216",
       "source": "Greenhouse",
       "tags": [
         "HR (67F)"
@@ -94007,18 +94016,6 @@
       "source": "Greenhouse",
       "tags": [
         "Safety (7GB)"
-      ],
-      "posted": "2026-11-12T16:59:24-05:00"
-    },
-    {
-      "id": "greenhouse-waymo-8063637",
-      "title": "Program Manager, Germany Regulatory",
-      "company": "Waymo",
-      "location": "Munich, Bavaria, Germany ",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8063637",
-      "source": "Greenhouse",
-      "tags": [
-        "Product (78L)"
       ],
       "posted": "2026-11-12T16:59:24-05:00"
     },
@@ -104609,7 +104606,7 @@
       "id": "ashby-harvey-0f979347-a9f9-4aa3-8689-b2a14a7675bf",
       "title": "GTM Strategy and Operations, APAC",
       "company": "Harvey",
-      "location": "Sydney",
+      "location": "Singapore",
       "url": "https://jobs.ashbyhq.com/harvey/0f979347-a9f9-4aa3-8689-b2a14a7675bf",
       "source": "Ashby",
       "tags": [
@@ -111264,186 +111261,6 @@
         "Advanced Technologies"
       ],
       "posted": "2026-10-30T11:15:06-04:00"
-    },
-    {
-      "id": "ashby-sierra-82385a8a-4dd8-4767-b079-f7bb9c64a0ac",
-      "title": "Operations Manager, Product & Engineering (Incident Operations)",
-      "company": "Sierra",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/Sierra/82385a8a-4dd8-4767-b079-f7bb9c64a0ac",
-      "source": "Ashby",
-      "tags": [
-        "Operations"
-      ],
-      "posted": "2026-10-30T14:32:40.140+00:00"
-    },
-    {
-      "id": "lever-loftorbital-ccb156ad-ccfa-4b2c-8417-59f8d528fa28",
-      "title": "Ground Software Engineer - Core",
-      "company": "loftorbital",
-      "location": "Toulouse, Occitanie",
-      "url": "https://jobs.lever.co/loftorbital/ccb156ad-ccfa-4b2c-8417-59f8d528fa28",
-      "source": "Lever",
-      "tags": [
-        "Ground Platform"
-      ],
-      "posted": "2026-10-30T14:30:49.554Z"
-    },
-    {
-      "id": "ashby-reliable-robotics-1a500975-72ca-47e1-8d6d-61a31ace9626",
-      "title": "Sr. Harness Manufacturing Engineer (EWIS)",
-      "company": "Reliable Robotics",
-      "location": "Mountain View, CA",
-      "url": "https://jobs.ashbyhq.com/reliable-robotics/1a500975-72ca-47e1-8d6d-61a31ace9626",
-      "source": "Ashby",
-      "tags": [
-        "Production"
-      ],
-      "posted": "2026-10-30T14:19:34.286+00:00"
-    },
-    {
-      "id": "greenhouse-rocketlab-7853632003",
-      "title": "Composite Development Technician, all levels ",
-      "company": "Rocket Lab Corporation",
-      "location": "Middle River, MD",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7853632003",
-      "source": "Greenhouse",
-      "tags": [
-        "2256 Neutron - SSC"
-      ],
-      "posted": "2026-10-30T10:15:51-04:00"
-    },
-    {
-      "id": "ashby-openai-ec0aa7c7-8995-4e01-9939-594a94549f85",
-      "title": "Applied AI Delivery Lead - London",
-      "company": "OpenAI",
-      "location": "London, UK",
-      "url": "https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85",
-      "source": "Ashby",
-      "tags": [
-        "Go To Market"
-      ],
-      "posted": "2026-10-30T14:00:43.750+00:00"
-    },
-    {
-      "id": "ashby-vanta-31cdf07c-21ab-460c-912e-f288dc38090e",
-      "title": "Staff Software Engineer, AI and Data Risk",
-      "company": "Vanta",
-      "location": "Remote - Ireland",
-      "url": "https://jobs.ashbyhq.com/vanta/31cdf07c-21ab-460c-912e-f288dc38090e",
-      "source": "Ashby",
-      "tags": [
-        "Software Engineering"
-      ],
-      "posted": "2026-10-30T13:21:59.704+00:00"
-    },
-    {
-      "id": "ashby-sierra-6bed3d2f-5340-48d2-81dc-11f16d2cb1dc",
-      "title": "Revenue Operations",
-      "company": "Sierra",
-      "location": "London",
-      "url": "https://jobs.ashbyhq.com/Sierra/6bed3d2f-5340-48d2-81dc-11f16d2cb1dc",
-      "source": "Ashby",
-      "tags": [
-        "Operations"
-      ],
-      "posted": "2026-10-30T10:39:28.076+00:00"
-    },
-    {
-      "id": "greenhouse-apptronik-6239229004",
-      "title": "Sr. Software Systems Safety Engineer ",
-      "company": "Apptronik",
-      "location": "Sunnyvale, California",
-      "url": "https://boards.greenhouse.io/apptronik/jobs/6239229004?gh_jid=6239229004",
-      "source": "Greenhouse",
-      "tags": [
-        "Product"
-      ],
-      "posted": "2026-10-30T06:12:16-04:00"
-    },
-    {
-      "id": "lever-loftorbital-08f2ac1a-587d-4519-b7b8-f3c23e1fb3fa",
-      "title": "IT  Administrator",
-      "company": "loftorbital",
-      "location": "Abu Dhabi",
-      "url": "https://jobs.lever.co/loftorbital/08f2ac1a-587d-4519-b7b8-f3c23e1fb3fa",
-      "source": "Lever",
-      "tags": [
-        "Operations"
-      ],
-      "posted": "2026-10-30T09:43:33.712Z"
-    },
-    {
-      "id": "greenhouse-k2spacecorporation-5316368008",
-      "title": "Welder & Fabrication Technician ",
-      "company": "K2 Space ",
-      "location": "Los Angeles, CA",
-      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5316368008",
-      "source": "Greenhouse",
-      "tags": [
-        "Production"
-      ],
-      "posted": "2026-10-30T00:54:05-04:00"
-    },
-    {
-      "id": "greenhouse-archer56-8077822003",
-      "title": "Equity Manager ",
-      "company": "Archer",
-      "location": "San Jose, California, United States",
-      "url": "https://job-boards.greenhouse.io/archer56/jobs/8077822003",
-      "source": "Greenhouse",
-      "tags": [
-        "People Operations"
-      ],
-      "posted": "2026-10-30T00:43:08-04:00"
-    },
-    {
-      "id": "ashby-harvey-37050642-ee74-457a-829c-ea7e77ec3cfc",
-      "title": "Account Executive, Mid-Market - Mexico",
-      "company": "Harvey",
-      "location": "Mexico",
-      "url": "https://jobs.ashbyhq.com/harvey/37050642-ee74-457a-829c-ea7e77ec3cfc",
-      "source": "Ashby",
-      "tags": [
-        "Go to Market"
-      ],
-      "posted": "2026-10-30T01:03:18.679+00:00"
-    },
-    {
-      "id": "ashby-openai-4bcc25ef-cf03-47db-896c-0fd9122afab1",
-      "title": "Research Program Manager, Safety Measurement ",
-      "company": "OpenAI",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/openai/4bcc25ef-cf03-47db-896c-0fd9122afab1",
-      "source": "Ashby",
-      "tags": [
-        "Research"
-      ],
-      "posted": "2026-10-30T00:00:05.054+00:00"
-    },
-    {
-      "id": "greenhouse-k2spacecorporation-5467051008",
-      "title": "Technical Program Manager, Flight Software",
-      "company": "K2 Space ",
-      "location": "Los Angeles, CA",
-      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5467051008",
-      "source": "Greenhouse",
-      "tags": [
-        "Software"
-      ],
-      "posted": "2026-10-29T19:28:22-04:00"
-    },
-    {
-      "id": "ashby-crusoe-db42ecb7-0697-45cd-9d82-ec6858bb6c5b",
-      "title": "Senior Technical Recruiter II",
-      "company": "Crusoe",
-      "location": "Sunnyvale, CA - US",
-      "url": "https://jobs.ashbyhq.com/Crusoe/db42ecb7-0697-45cd-9d82-ec6858bb6c5b",
-      "source": "Ashby",
-      "tags": [
-        "People"
-      ],
-      "posted": "2026-10-29T23:17:01.694+00:00"
     }
   ]
 }
